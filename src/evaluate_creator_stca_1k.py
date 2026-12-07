@@ -205,7 +205,7 @@ def evaluate(cache, ranker):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("checkpoint", type=Path)
-    parser.add_argument("--cache", type=Path, default=Path(__file__).parent / "runs" / "1k_cache")
+    parser.add_argument("--cache", type=Path, default=Path(__file__).resolve().parents[1] / "runs" / "1k_cache")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     from creator_stca_1k import load_creator_ranker

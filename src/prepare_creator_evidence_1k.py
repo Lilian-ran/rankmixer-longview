@@ -18,7 +18,7 @@ TAB_COUNT = 15
 DURATION_BINS = len(DURATION_CUTS) + 2
 PRIOR_COUNT = 32
 FEATURE_NAMES = ["context_logit", "tag_logit_lift", "author_logit_lift", "log1p_author_support"]
-DEFAULT_OUTPUT = Path(__file__).parent / "runs" / "1k_creator_evidence"
+DEFAULT_OUTPUT = Path(__file__).resolve().parents[1] / "runs" / "1k_creator_evidence"
 
 
 def file_digest(path):

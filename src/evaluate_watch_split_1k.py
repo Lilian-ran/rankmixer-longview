@@ -217,7 +217,7 @@ if __name__ == "__main__":
     parser.add_argument("split", type=Path)
     parser.add_argument("--compare-stca", action="store_true",
                         help="Compare a split-feedback simple checkpoint (D) with split-feedback STCA (E).")
-    parser.add_argument("--cache", type=Path, default=Path(__file__).parent / "runs" / "1k_cache")
+    parser.add_argument("--cache", type=Path, default=Path(__file__).resolve().parents[1] / "runs" / "1k_cache")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     torch.set_num_threads(3)

@@ -265,7 +265,7 @@ if __name__ == "__main__":
     parser.add_argument("stca_checkpoint", type=Path)
     parser.add_argument("--no-feedback-checkpoint", type=Path,
                         help="Add a simple ranker trained without prior long-view feedback.")
-    parser.add_argument("--cache", type=Path, default=Path(__file__).parent / "runs" / "1k_cache")
+    parser.add_argument("--cache", type=Path, default=Path(__file__).resolve().parents[1] / "runs" / "1k_cache")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     torch.set_num_threads(4)

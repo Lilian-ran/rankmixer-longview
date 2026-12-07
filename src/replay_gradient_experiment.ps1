@@ -1,8 +1,9 @@
 param([ValidateSet('rank','mlp','evaluate')][string]$Lane, [string]$Python = 'python')
 $ErrorActionPreference='Stop'
-Set-Location $PSScriptRoot
+Set-Location (Split-Path -Parent $PSScriptRoot)
 
 function Invoke-Stage([string[]]$Arguments){
+    $Arguments[0] = Join-Path $PSScriptRoot $Arguments[0]
     & $Python -B @Arguments
     if($LASTEXITCODE -ne 0){throw "Experiment stopped with exit code $LASTEXITCODE for $Arguments"}
 }

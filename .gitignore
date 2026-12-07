@@ -7,3 +7,5 @@ __pycache__/
 *.parquet
 .venv/
 runs/local*/
+
+/runs/

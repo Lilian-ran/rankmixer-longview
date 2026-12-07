@@ -58,7 +58,7 @@ def main():
             name = f"history_feedback_{args.seed}"
         else:
             name = "baseline_v1" if args.seed == 42 else f"baseline_{args.seed}"
-        args.output = Path(__file__).parent / "runs" / name
+        args.output = Path(__file__).resolve().parents[1] / "runs" / name
     if args.output.exists():
         parser.error(f"Output already exists: {args.output}. Choose a new --output to preserve this run.")
 

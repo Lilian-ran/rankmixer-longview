@@ -23,7 +23,7 @@
 
 神经网络每轮抽样记录第 1、2、3、10、50 步、其后每 200 步及最后一步的每个参数张量。每项依次为损失梯度 L2 范数、真实 optimizer.step 前后参数差的 L2 范数、更新前参数 L2 范数。空值表示该参数没有梯度。非冻结参数在梯度为零时仍可能因 AdamW 的权重衰减而改变。日志描述本轮抽样时刻，无法排除两次采样之间的瞬时尖峰。过去几次实验没有这批逐步梯度记录。
 
-[作者系数拟合轨迹（42）](runs/1k_gradient_review/author_42.json) · [作者系数拟合轨迹（2026）](runs/1k_gradient_review/author_2026.json) · [记录器](gradient_audit.py) · [MLP 训练与评估](compare_mlp_gradients.py)
+[作者系数拟合轨迹（42）](../results/1k_gradient_review/author_42.json) · [作者系数拟合轨迹（2026）](../results/1k_gradient_review/author_2026.json) · [记录器](../src/gradient_audit.py) · [MLP 训练与评估](../src/compare_mlp_gradients.py)
 
 ## 排序与资源结果
 
@@ -31,10 +31,10 @@
 
 | 时段、种子 | 整体 AUC | 整体 GAUC | 整体 Log Loss | 少曝光 GAUC | 整体 GAUC 差（百分点，95% 区间） |
 |---|---|---|---|---|---|
-| [4 月 22–29 日，42](runs/1k_gradient_review/validation_42.json) | 0.81054 → 0.81088 | 0.72905 → 0.72979 | 0.45108 → 0.45023 | 0.73267 → 0.73378 | +0.074 [-0.067, +0.219] |
-| [4 月 22–29 日，2026](runs/1k_gradient_review/validation_2026.json) | 0.81079 → 0.81042 | 0.72873 → 0.72815 | 0.45024 → 0.45082 | 0.73278 → 0.73269 | -0.058 [-0.213, +0.088] |
-| [4 月 30 日–5 月 8 日，42](runs/1k_gradient_review/later_42.json) | 0.81379 → 0.81414 | 0.73124 → 0.73128 | 0.44478 → 0.44428 | 0.73339 → 0.73342 | +0.004 [-0.145, +0.160] |
-| [4 月 30 日–5 月 8 日，2026](runs/1k_gradient_review/later_2026.json) | 0.81350 → 0.81372 | 0.73005 → 0.72981 | 0.44477 → 0.44472 | 0.73228 → 0.73191 | -0.024 [-0.167, +0.118] |
+| [4 月 22–29 日，42](../results/1k_gradient_review/validation_42.json) | 0.81054 → 0.81088 | 0.72905 → 0.72979 | 0.45108 → 0.45023 | 0.73267 → 0.73378 | +0.074 [-0.067, +0.219] |
+| [4 月 22–29 日，2026](../results/1k_gradient_review/validation_2026.json) | 0.81079 → 0.81042 | 0.72873 → 0.72815 | 0.45024 → 0.45082 | 0.73278 → 0.73269 | -0.058 [-0.213, +0.088] |
+| [4 月 30 日–5 月 8 日，42](../results/1k_gradient_review/later_42.json) | 0.81379 → 0.81414 | 0.73124 → 0.73128 | 0.44478 → 0.44428 | 0.73339 → 0.73342 | +0.004 [-0.145, +0.160] |
+| [4 月 30 日–5 月 8 日，2026](../results/1k_gradient_review/later_2026.json) | 0.81350 → 0.81372 | 0.73005 → 0.72981 | 0.44477 → 0.44472 | 0.73228 → 0.73191 | -0.024 [-0.167, +0.118] |
 
 单独看拟合动态合分前的平均版，数据如下，可区分骨干比较和最终方案比较。
 
@@ -54,7 +54,7 @@ CPU 实测使用同一机器、3 个线程、同一批预构造输入、相同�
 | 128 | MLP | 2.280 | 3.330 | 52,258 |
 | 128 | RankMixer | 2.609 | 3.697 | 46,536 |
 
-[原始耗时与参数规模](runs/1k_gradient_review/cost.json)
+[原始耗时与参数规模](../results/1k_gradient_review/cost.json)
 
 ## 各步的梯度观察
 
@@ -74,9 +74,9 @@ STCA 的输出投影从零开始，因此第一个反向步骤内部注意力拿
 
 基线、第三、第四项重跑与旧记录的逐轮验证 AUC 最大绝对差依次为 9.23e-09、5.13e-10、8.98e-09。两种子的 RankMixer 合分头也与存档进行了参数逐项核验。
 
-![逐层梯度抽样曲线](runs/1k_gradient_review/sampled_gradients.png)
+![逐层梯度抽样曲线](../results/1k_gradient_review/sampled_gradients.png)
 
-[各参数的梯度和更新量摘要](runs/1k_gradient_review/gradient_summary.json) · [基线逐步日志](runs/1k_grad_base_42/gradients.jsonl) · [第三项](runs/1k_grad_recent_42/gradients.jsonl) · [第四项](runs/1k_grad_metadata_42/gradients.jsonl) · [第五项](runs/1k_gradient_review/gate_rank_42.jsonl) · [MLP](runs/1k_grad_mlp_42/gradients.jsonl)
+[各参数的梯度和更新量摘要](../results/1k_gradient_review/gradient_summary.json) · [基线逐步日志](../results/1k_grad_base_42/gradients.jsonl) · [第三项](../results/1k_grad_recent_42/gradients.jsonl) · [第四项](../results/1k_grad_metadata_42/gradients.jsonl) · [第五项](../results/1k_gradient_review/gate_rank_42.jsonl) · [MLP](../results/1k_grad_mlp_42/gradients.jsonl)
 
 ## 复现
 

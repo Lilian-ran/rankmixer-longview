@@ -163,7 +163,7 @@ def score_preselected_example(cache, head):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    root = Path(__file__).parent
+    root = Path(__file__).resolve().parents[1]
     parser.add_argument("--seeds", nargs="+", type=int, default=[42,2026])
     parser.add_argument("--cache", type=Path, default=root / "runs/1k_cache")
     parser.add_argument("--data-dir", type=Path, default=root / "data/kuairand-1k/KuaiRand-1K/data")
