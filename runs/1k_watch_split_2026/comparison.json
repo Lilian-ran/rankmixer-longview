@@ -1,0 +1,342 @@
+{
+  "seed": 2026,
+  "configs": {
+    "B": {
+      "history_method": "tag_only",
+      "seed": 2026,
+      "epochs": 3,
+      "batch_size": 2048,
+      "optimizer": "AdamW",
+      "learning_rate": 0.002,
+      "weight_decay": 0.01,
+      "width": 16,
+      "history_length": 16,
+      "num_users": 1000,
+      "num_video_embeddings": 78327,
+      "manifest_sha256": "e6dd8cc7345fef88b50a25a6f554c94c33f34fa99150b5f8b960387853824487",
+      "device": "cpu",
+      "threads": 3
+    },
+    "D": {
+      "history_method": "tag_only",
+      "use_history_feedback": true,
+      "split_watch_feedback": true,
+      "seed": 2026,
+      "epochs": 3,
+      "batch_size": 2048,
+      "optimizer": "AdamW",
+      "learning_rate": 0.002,
+      "weight_decay": 0.01,
+      "width": 16,
+      "history_length": 16,
+      "num_users": 1000,
+      "num_video_embeddings": 78327,
+      "manifest_sha256": "e6dd8cc7345fef88b50a25a6f554c94c33f34fa99150b5f8b960387853824487",
+      "device": "cpu",
+      "threads": 3
+    }
+  },
+  "pointwise": {
+    "B": {
+      "auc": 0.8039179246645951,
+      "log_loss": 0.4561512986695123,
+      "gauc": 0.7168094080874745,
+      "gauc_users": 960,
+      "gauc_exposures": 99921
+    },
+    "D": {
+      "auc": 0.8047854869060218,
+      "log_loss": 0.45552579720806535,
+      "gauc": 0.7180945972373243,
+      "gauc_users": 960,
+      "gauc_exposures": 99921
+    },
+    "D_suppressed": {
+      "auc": 0.8038221212949104,
+      "log_loss": 0.45690653228159206,
+      "gauc": 0.716618284059135,
+      "gauc_users": 960,
+      "gauc_exposures": 99921
+    }
+  },
+  "pointwise_gauc_by_exposure": {
+    "exposed_to_state_3": {
+      "exposures": 61738,
+      "by_arm": {
+        "B": {
+          "gauc": 0.679004164834575,
+          "gauc_users": 937,
+          "gauc_exposures": 61621
+        },
+        "D": {
+          "gauc": 0.6806691713739811,
+          "gauc_users": 937,
+          "gauc_exposures": 61621
+        },
+        "D_suppressed": {
+          "gauc": 0.6790805979989393,
+          "gauc_users": 937,
+          "gauc_exposures": 61621
+        }
+      }
+    },
+    "without_state_3": {
+      "exposures": 38262,
+      "by_arm": {
+        "B": {
+          "gauc": 0.7641861162570625,
+          "gauc_users": 861,
+          "gauc_exposures": 37901
+        },
+        "D": {
+          "gauc": 0.7641870320545731,
+          "gauc_users": 861,
+          "gauc_exposures": 37901
+        },
+        "D_suppressed": {
+          "gauc": 0.7641870320545731,
+          "gauc_users": 861,
+          "gauc_exposures": 37901
+        }
+      }
+    }
+  },
+  "gauc_D_minus_B": {
+    "delta": 0.0012851891498498217,
+    "user_bootstrap_95pct": [
+      0.0005825169317099506,
+      0.0019624014860592717
+    ]
+  },
+  "validation_rows": 100000,
+  "validation_rows_with_state_3": 61738,
+  "pair_groups_B_to_D": {
+    "overall": {
+      "pairs": 2665,
+      "users": 381,
+      "before": {
+        "correct": 1518,
+        "wrong": 1139,
+        "ties": 8
+      },
+      "after": {
+        "correct": 1519,
+        "wrong": 1138,
+        "ties": 8
+      },
+      "corrected": 23,
+      "new_errors": 22,
+      "net_correct": 1,
+      "direction_reversals": 45,
+      "accuracy_change": 0.000375234521575985,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.005569064286023374,
+        0.0056228294821799255
+      ],
+      "tie_to_correct": 0,
+      "correct_to_tie": 0
+    },
+    "exposed_to_state_3": {
+      "pairs": 1619,
+      "users": 288,
+      "before": {
+        "correct": 936,
+        "wrong": 678,
+        "ties": 5
+      },
+      "after": {
+        "correct": 941,
+        "wrong": 673,
+        "ties": 5
+      },
+      "corrected": 15,
+      "new_errors": 10,
+      "net_correct": 5,
+      "direction_reversals": 25,
+      "accuracy_change": 0.0030883261272390363,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.005306822395253986,
+        0.011599063429402109
+      ],
+      "tie_to_correct": 0,
+      "correct_to_tie": 0
+    },
+    "without_state_3": {
+      "pairs": 1046,
+      "users": 227,
+      "before": {
+        "correct": 582,
+        "wrong": 461,
+        "ties": 3
+      },
+      "after": {
+        "correct": 578,
+        "wrong": 465,
+        "ties": 3
+      },
+      "corrected": 8,
+      "new_errors": 12,
+      "net_correct": -4,
+      "direction_reversals": 20,
+      "accuracy_change": -0.0038240917782026767,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.012098702664796634,
+        0.005128424657534245
+      ],
+      "tie_to_correct": 0,
+      "correct_to_tie": 0
+    },
+    "mixed": {
+      "pairs": 286,
+      "users": 108,
+      "before": {
+        "correct": 169,
+        "wrong": 117,
+        "ties": 0
+      },
+      "after": {
+        "correct": 169,
+        "wrong": 117,
+        "ties": 0
+      },
+      "corrected": 3,
+      "new_errors": 3,
+      "net_correct": 0,
+      "direction_reversals": 6,
+      "accuracy_change": 0.0,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.0189873417721519,
+        0.018382916817033558
+      ],
+      "tie_to_correct": 0,
+      "correct_to_tie": 0
+    },
+    "clear_recent": {
+      "pairs": 131,
+      "users": 11,
+      "before": {
+        "correct": 76,
+        "wrong": 55,
+        "ties": 0
+      },
+      "after": {
+        "correct": 77,
+        "wrong": 54,
+        "ties": 0
+      },
+      "corrected": 1,
+      "new_errors": 0,
+      "net_correct": 1,
+      "direction_reversals": 1,
+      "accuracy_change": 0.007633587786259542,
+      "accuracy_change_95pct_user_bootstrap": [
+        0.0,
+        0.009259259259259259
+      ],
+      "tie_to_correct": 0,
+      "correct_to_tie": 0
+    }
+  },
+  "frozen_D_to_suppressed_on_exposed_pairs": {
+    "pairs": 1619,
+    "users": 288,
+    "before": {
+      "correct": 941,
+      "wrong": 673,
+      "ties": 5
+    },
+    "after": {
+      "correct": 941,
+      "wrong": 673,
+      "ties": 5
+    },
+    "corrected": 7,
+    "new_errors": 7,
+    "net_correct": 0,
+    "direction_reversals": 14,
+    "accuracy_change": 0.0,
+    "accuracy_change_95pct_user_bootstrap": [
+      -0.004360782934436233,
+      0.006730157142337489
+    ]
+  },
+  "design": "Both candidate scores use the earlier exposure snapshot. In D_suppressed, only history code 3 is mapped to 1, with D weights fixed.",
+  "uncertainty": "Paired 95% percentile intervals resample users with replacement, 2000 draws conditional on the trained checkpoints.",
+  "examples": {
+    "corrected": {
+      "anchor_tab": 4,
+      "state_3_count": 2,
+      "most_recent_state_3_example": {
+        "user_id": 515,
+        "video_id": 295458,
+        "timestamp_ms": 1651220462740,
+        "long_view": 0,
+        "play_ms": 14501
+      },
+      "candidates": [
+        {
+          "user_id": 515,
+          "video_id": 748898,
+          "timestamp_ms": 1651220602305,
+          "long_view": 1,
+          "play_ms": 77383,
+          "scores": {
+            "B": 0.540644572926015,
+            "D": 0.5333471221289867,
+            "D_suppressed": 0.5309075738450711
+          }
+        },
+        {
+          "user_id": 515,
+          "video_id": 1549705,
+          "timestamp_ms": 1651220866808,
+          "long_view": 0,
+          "play_ms": 0,
+          "scores": {
+            "B": 0.5414057653148603,
+            "D": 0.5307786348708522,
+            "D_suppressed": 0.5301428759963582
+          }
+        }
+      ]
+    },
+    "new_error": {
+      "anchor_tab": 1,
+      "state_3_count": 2,
+      "most_recent_state_3_example": {
+        "user_id": 4,
+        "video_id": 1205375,
+        "timestamp_ms": 1650811967889,
+        "long_view": 0,
+        "play_ms": 10741
+      },
+      "candidates": [
+        {
+          "user_id": 4,
+          "video_id": 3973216,
+          "timestamp_ms": 1650812065800,
+          "long_view": 1,
+          "play_ms": 162261,
+          "scores": {
+            "B": 0.4428024057670793,
+            "D": 0.44056776492592753,
+            "D_suppressed": 0.426688660511332
+          }
+        },
+        {
+          "user_id": 4,
+          "video_id": 96090,
+          "timestamp_ms": 1650812073456,
+          "long_view": 0,
+          "play_ms": 7848,
+          "scores": {
+            "B": 0.43850703818085174,
+            "D": 0.44078931138956035,
+            "D_suppressed": 0.4246723221503817
+          }
+        }
+      ]
+    }
+  },
+  "example_selection": "Among exposed strict reversals in either direction, closest to the median change of signed long-view score margin."
+}

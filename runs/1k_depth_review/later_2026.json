@@ -1,0 +1,234 @@
+{
+  "all": {
+    "metrics": {
+      "rank_average": {
+        "auc": 0.8131305225164537,
+        "log_loss": 0.4452930128083896,
+        "gauc": 0.7289390008761465,
+        "gauc_users": 980,
+        "gauc_exposures": 99894
+      },
+      "rank_dynamic": {
+        "auc": 0.8137178479538365,
+        "log_loss": 0.44471722515931394,
+        "gauc": 0.7298111749860684,
+        "gauc_users": 980,
+        "gauc_exposures": 99894
+      },
+      "wide_average": {
+        "auc": 0.8131107339165579,
+        "log_loss": 0.4452845986167073,
+        "gauc": 0.7295662740790329,
+        "gauc_users": 980,
+        "gauc_exposures": 99894
+      },
+      "wide_dynamic": {
+        "auc": 0.813957940726383,
+        "log_loss": 0.4443982177676244,
+        "gauc": 0.7308645592065449,
+        "gauc_users": 980,
+        "gauc_exposures": 99894
+      },
+      "deep_average": {
+        "auc": 0.8130267281517622,
+        "log_loss": 0.44540139753130614,
+        "gauc": 0.7288647461464278,
+        "gauc_users": 980,
+        "gauc_exposures": 99894
+      },
+      "deep_dynamic": {
+        "auc": 0.813601324916296,
+        "log_loss": 0.44495192507189174,
+        "gauc": 0.7294588705874511,
+        "gauc_users": 980,
+        "gauc_exposures": 99894
+      }
+    },
+    "rank_minus_deep_gauc": {
+      "average": {
+        "delta": 7.425472971875397e-05,
+        "user_bootstrap_95pct": [
+          -0.0010084487774591796,
+          0.0011549975891094921
+        ]
+      },
+      "dynamic": {
+        "delta": 0.00035230439861753504,
+        "user_bootstrap_95pct": [
+          -0.0008151806238021644,
+          0.0014886285332414936
+        ]
+      }
+    },
+    "deep_minus_wide_gauc": {
+      "delta": -0.0014056886190939603,
+      "user_bootstrap_95pct": [
+        -0.002826998871837077,
+        1.583972057781685e-05
+      ]
+    }
+  },
+  "rare": {
+    "metrics": {
+      "rank_average": {
+        "auc": 0.8143796824473234,
+        "log_loss": 0.44127624482338196,
+        "gauc": 0.7310693974100668,
+        "gauc_users": 976,
+        "gauc_exposures": 95725
+      },
+      "rank_dynamic": {
+        "auc": 0.8150416406950265,
+        "log_loss": 0.4406456435953783,
+        "gauc": 0.7319115231654518,
+        "gauc_users": 976,
+        "gauc_exposures": 95725
+      },
+      "wide_average": {
+        "auc": 0.8143845098150438,
+        "log_loss": 0.44128708875522626,
+        "gauc": 0.731660947907506,
+        "gauc_users": 976,
+        "gauc_exposures": 95725
+      },
+      "wide_dynamic": {
+        "auc": 0.8152300624617392,
+        "log_loss": 0.4404202284111005,
+        "gauc": 0.7329616393896355,
+        "gauc_users": 976,
+        "gauc_exposures": 95725
+      },
+      "deep_average": {
+        "auc": 0.814248018079778,
+        "log_loss": 0.44139606815775956,
+        "gauc": 0.7307881722294189,
+        "gauc_users": 976,
+        "gauc_exposures": 95725
+      },
+      "deep_dynamic": {
+        "auc": 0.8148302246113769,
+        "log_loss": 0.44094696365376856,
+        "gauc": 0.7314383994255004,
+        "gauc_users": 976,
+        "gauc_exposures": 95725
+      }
+    },
+    "rank_minus_deep_gauc": {
+      "average": {
+        "delta": 0.00028122518064803203,
+        "user_bootstrap_95pct": [
+          -0.0008034667012332834,
+          0.0014149959832224712
+        ]
+      },
+      "dynamic": {
+        "delta": 0.0004731237399516005,
+        "user_bootstrap_95pct": [
+          -0.0006722346526862151,
+          0.0016270233982906392
+        ]
+      }
+    },
+    "deep_minus_wide_gauc": {
+      "delta": -0.001523239964135185,
+      "user_bootstrap_95pct": [
+        -0.00294838127123314,
+        -8.005616435180454e-05
+      ]
+    }
+  },
+  "unseen": {
+    "metrics": {
+      "rank_average": {
+        "auc": 0.8142470839477689,
+        "log_loss": 0.4400177753715135,
+        "gauc": 0.7326418785615312,
+        "gauc_users": 969,
+        "gauc_exposures": 85053
+      },
+      "rank_dynamic": {
+        "auc": 0.8149381315285955,
+        "log_loss": 0.4393766584159666,
+        "gauc": 0.73358978877654,
+        "gauc_users": 969,
+        "gauc_exposures": 85053
+      },
+      "wide_average": {
+        "auc": 0.8143242211790694,
+        "log_loss": 0.440007054690605,
+        "gauc": 0.7335487991324413,
+        "gauc_users": 969,
+        "gauc_exposures": 85053
+      },
+      "wide_dynamic": {
+        "auc": 0.815166552539105,
+        "log_loss": 0.4391512976853724,
+        "gauc": 0.7346202149351256,
+        "gauc_users": 969,
+        "gauc_exposures": 85053
+      },
+      "deep_average": {
+        "auc": 0.8140551376033327,
+        "log_loss": 0.4402025102520338,
+        "gauc": 0.732384797948333,
+        "gauc_users": 969,
+        "gauc_exposures": 85053
+      },
+      "deep_dynamic": {
+        "auc": 0.8146394329017653,
+        "log_loss": 0.43976489450970774,
+        "gauc": 0.733011871969197,
+        "gauc_users": 969,
+        "gauc_exposures": 85053
+      }
+    },
+    "rank_minus_deep_gauc": {}
+  },
+  "frequent": {
+    "metrics": {
+      "rank_average": {
+        "auc": 0.7710247649987465,
+        "log_loss": 0.5388179637405165,
+        "gauc": 0.6712443096451852,
+        "gauc_users": 475,
+        "gauc_exposures": 3144
+      },
+      "rank_dynamic": {
+        "auc": 0.7704329886441097,
+        "log_loss": 0.539518435337381,
+        "gauc": 0.6691965803326378,
+        "gauc_users": 475,
+        "gauc_exposures": 3144
+      },
+      "wide_average": {
+        "auc": 0.7701468123325675,
+        "log_loss": 0.5383611504716204,
+        "gauc": 0.6751257382115881,
+        "gauc_users": 475,
+        "gauc_exposures": 3144
+      },
+      "wide_dynamic": {
+        "auc": 0.7708274198861718,
+        "log_loss": 0.5370202613524284,
+        "gauc": 0.6806597106545187,
+        "gauc_users": 475,
+        "gauc_exposures": 3144
+      },
+      "deep_average": {
+        "auc": 0.7718876966458582,
+        "log_loss": 0.538660016034072,
+        "gauc": 0.6845034570372749,
+        "gauc_users": 475,
+        "gauc_exposures": 3144
+      },
+      "deep_dynamic": {
+        "auc": 0.7722823868710078,
+        "log_loss": 0.5382019762356823,
+        "gauc": 0.6797715406641373,
+        "gauc_users": 475,
+        "gauc_exposures": 3144
+      }
+    },
+    "rank_minus_deep_gauc": {}
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "threads": 3,
+  "torch_version": "2.12.1+cpu",
+  "warmup_per_arm": 20,
+  "timed_per_arm": 200,
+  "order": [
+    "fourth",
+    "fifth"
+  ],
+  "seed": 42,
+  "scope": "eager CPU neural forward, prebuilt batches, no author features, feature IO or networking",
+  "results": {
+    "1": [
+      {
+        "p50_ms": 1.663,
+        "p95_ms": 2.7340599999999986,
+        "rows_per_second": 552.8669329458105
+      },
+      {
+        "p50_ms": 1.76225,
+        "p95_ms": 2.707119999999999,
+        "rows_per_second": 529.1708052233392
+      }
+    ],
+    "128": [
+      {
+        "p50_ms": 3.07495,
+        "p95_ms": 4.26492,
+        "rows_per_second": 40319.786305132584
+      },
+      {
+        "p50_ms": 3.2687,
+        "p95_ms": 4.505904999999999,
+        "rows_per_second": 37944.25721819089
+      }
+    ]
+  }
+}

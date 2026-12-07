@@ -1,0 +1,529 @@
+{
+  "cohorts": {
+    "all": {
+      "rows": 100000,
+      "metrics": {
+        "independent": {
+          "auc": 0.8101998851422509,
+          "log_loss": 0.4508813053179874,
+          "gauc": 0.7276085408574694,
+          "gauc_users": 960,
+          "gauc_exposures": 99921
+        },
+        "shared": {
+          "auc": 0.8095954191525123,
+          "log_loss": 0.4515140514190754,
+          "gauc": 0.7271763563455566,
+          "gauc_users": 960,
+          "gauc_exposures": 99921
+        },
+        "centered": {
+          "auc": 0.8097285944009877,
+          "log_loss": 0.451505172576831,
+          "gauc": 0.7269805022052598,
+          "gauc_users": 960,
+          "gauc_exposures": 99921
+        },
+        "offsets_disabled": {
+          "auc": 0.8049941767016272,
+          "log_loss": 0.4583351767399056,
+          "gauc": 0.7220636699963973,
+          "gauc_users": 960,
+          "gauc_exposures": 99921
+        }
+      },
+      "differences": {}
+    },
+    "rare": {
+      "rows": 92491,
+      "metrics": {
+        "independent": {
+          "auc": 0.8134788036970141,
+          "log_loss": 0.4426518448623487,
+          "gauc": 0.7318923062861785,
+          "gauc_users": 951,
+          "gauc_exposures": 92377
+        },
+        "shared": {
+          "auc": 0.8126695345466589,
+          "log_loss": 0.44347173686831487,
+          "gauc": 0.7311850355989923,
+          "gauc_users": 951,
+          "gauc_exposures": 92377
+        },
+        "centered": {
+          "auc": 0.8127376179936746,
+          "log_loss": 0.44346179152391085,
+          "gauc": 0.7307529586368119,
+          "gauc_users": 951,
+          "gauc_exposures": 92377
+        },
+        "offsets_disabled": {
+          "auc": 0.8078266862632806,
+          "log_loss": 0.45024164403728517,
+          "gauc": 0.7258916146899458,
+          "gauc_users": 951,
+          "gauc_exposures": 92377
+        }
+      },
+      "differences": {
+        "independent_to_centered": {
+          "delta": -0.0011393476493667526,
+          "user_bootstrap_95pct": [
+            -0.0023132995381165227,
+            1.2017092603114942e-05
+          ]
+        },
+        "shared_to_centered": {
+          "delta": -0.00043207696218054107,
+          "user_bootstrap_95pct": [
+            -0.0013915193635525105,
+            0.0004954278233200816
+          ]
+        },
+        "independent_to_shared": {
+          "delta": -0.0007072706871862117,
+          "user_bootstrap_95pct": [
+            -0.00195658285766995,
+            0.0005705225158311138
+          ]
+        }
+      }
+    },
+    "unseen": {
+      "rows": 75222,
+      "metrics": {
+        "independent": {
+          "auc": 0.8144929848068108,
+          "log_loss": 0.4387764127052979,
+          "gauc": 0.732907233698515,
+          "gauc_users": 938,
+          "gauc_exposures": 75068
+        },
+        "shared": {
+          "auc": 0.8137725822246719,
+          "log_loss": 0.43945443629063013,
+          "gauc": 0.732722383809309,
+          "gauc_users": 938,
+          "gauc_exposures": 75068
+        },
+        "centered": {
+          "auc": 0.8139554952844956,
+          "log_loss": 0.43932891339253494,
+          "gauc": 0.7322639829021932,
+          "gauc_users": 938,
+          "gauc_exposures": 75068
+        },
+        "offsets_disabled": {
+          "auc": 0.8085844883484624,
+          "log_loss": 0.4464852320796407,
+          "gauc": 0.727245477156707,
+          "gauc_users": 938,
+          "gauc_exposures": 75068
+        }
+      },
+      "differences": {
+        "independent_to_centered": {
+          "delta": -0.0006432507963217486,
+          "user_bootstrap_95pct": [
+            -0.0018428614145441368,
+            0.0005900532126399147
+          ]
+        },
+        "shared_to_centered": {
+          "delta": -0.0004584009071155448,
+          "user_bootstrap_95pct": [
+            -0.0015349732656227276,
+            0.0006272328262493592
+          ]
+        },
+        "independent_to_shared": {
+          "delta": -0.00018484988920620376,
+          "user_bootstrap_95pct": [
+            -0.001552579892537716,
+            0.0011297884056138878
+          ]
+        }
+      }
+    },
+    "one_to_nine": {
+      "rows": 17269,
+      "metrics": {
+        "independent": {
+          "auc": 0.8086734701586362,
+          "log_loss": 0.4595328314694298,
+          "gauc": 0.7200169495519183,
+          "gauc_users": 841,
+          "gauc_exposures": 16679
+        },
+        "shared": {
+          "auc": 0.8074054665811639,
+          "log_loss": 0.460970687824051,
+          "gauc": 0.7162785945598485,
+          "gauc_users": 841,
+          "gauc_exposures": 16679
+        },
+        "centered": {
+          "auc": 0.8070149926607556,
+          "log_loss": 0.46146418649746884,
+          "gauc": 0.7134978217107074,
+          "gauc_users": 841,
+          "gauc_exposures": 16679
+        },
+        "offsets_disabled": {
+          "auc": 0.803971649770193,
+          "log_loss": 0.46660419081347,
+          "gauc": 0.712014926823407,
+          "gauc_users": 841,
+          "gauc_exposures": 16679
+        }
+      },
+      "differences": {}
+    },
+    "frequent": {
+      "rows": 7509,
+      "metrics": {
+        "independent": {
+          "auc": 0.7590877990427273,
+          "log_loss": 0.5522464707198363,
+          "gauc": 0.6565164052961654,
+          "gauc_users": 675,
+          "gauc_exposures": 6743
+        },
+        "shared": {
+          "auc": 0.7604610419132265,
+          "log_loss": 0.550574074739677,
+          "gauc": 0.6581572813190225,
+          "gauc_users": 675,
+          "gauc_exposures": 6743
+        },
+        "centered": {
+          "auc": 0.7614125441513371,
+          "log_loss": 0.5505783323804837,
+          "gauc": 0.6615563898657274,
+          "gauc_users": 675,
+          "gauc_exposures": 6743
+        },
+        "offsets_disabled": {
+          "auc": 0.7591392820408172,
+          "log_loss": 0.5580260720918918,
+          "gauc": 0.6602725198397675,
+          "gauc_users": 675,
+          "gauc_exposures": 6743
+        }
+      },
+      "differences": {}
+    }
+  },
+  "pairs": {
+    "shared": {
+      "all": {
+        "pairs": 1100,
+        "users": 460,
+        "old_correct": 659,
+        "new_correct": 639,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 51,
+        "new_errors": 71,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.0388531551003766,
+          0.0027156145822131374
+        ]
+      },
+      "any_known_difference": {
+        "pairs": 780,
+        "users": 374,
+        "old_correct": 458,
+        "new_correct": 445,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 38,
+        "new_errors": 51,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.04074124396135266,
+          0.005792061709913479
+        ]
+      },
+      "no_known_difference": {
+        "pairs": 320,
+        "users": 224,
+        "old_correct": 201,
+        "new_correct": 194,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 13,
+        "new_errors": 20,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.058632173161217674,
+          0.015440618062857764
+        ]
+      },
+      "upload_type": {
+        "pairs": 545,
+        "users": 313,
+        "old_correct": 310,
+        "new_correct": 304,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 27,
+        "new_errors": 33,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.03876112281305077,
+          0.017576242239393962
+        ]
+      },
+      "music_type": {
+        "pairs": 282,
+        "users": 182,
+        "old_correct": 176,
+        "new_correct": 166,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 13,
+        "new_errors": 23,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.0814067284614748,
+          0.0037178188980746805
+        ]
+      },
+      "orientation": {
+        "pairs": 204,
+        "users": 153,
+        "old_correct": 123,
+        "new_correct": 119,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 10,
+        "new_errors": 14,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.06436444017536082,
+          0.029426470588235214
+        ]
+      },
+      "corrected_example": [
+        {
+          "user_id": 862,
+          "video_id": 2174879,
+          "timestamp_ms": 1650621154690,
+          "long_view": 1,
+          "play_ms": 8738,
+          "C": 0.6867268551582034,
+          "with_fields": 0.6767767192292329,
+          "fields": {
+            "upload_type": "ShortImport",
+            "music_type": "9.0",
+            "orientation": "portrait"
+          }
+        },
+        {
+          "user_id": 862,
+          "video_id": 2808468,
+          "timestamp_ms": 1650632350706,
+          "long_view": 0,
+          "play_ms": 1767,
+          "C": 0.7096033772827455,
+          "with_fields": 0.6642132410047884,
+          "fields": {
+            "upload_type": "ShortCamera",
+            "music_type": "4.0",
+            "orientation": "portrait"
+          }
+        }
+      ],
+      "new_error_example": [
+        {
+          "user_id": 258,
+          "video_id": 206557,
+          "timestamp_ms": 1650638237061,
+          "long_view": 1,
+          "play_ms": 75889,
+          "C": 0.8184711487585128,
+          "with_fields": 0.7207485782127234,
+          "fields": {
+            "upload_type": "LongImport",
+            "music_type": "9.0",
+            "orientation": "portrait"
+          }
+        },
+        {
+          "user_id": 258,
+          "video_id": 2169658,
+          "timestamp_ms": 1650650711366,
+          "long_view": 0,
+          "play_ms": 0,
+          "C": 0.8068153378348155,
+          "with_fields": 0.7449534189743762,
+          "fields": {
+            "upload_type": "Web",
+            "music_type": "9.0",
+            "orientation": "portrait"
+          }
+        }
+      ]
+    },
+    "centered": {
+      "all": {
+        "pairs": 1100,
+        "users": 460,
+        "old_correct": 659,
+        "new_correct": 652,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 49,
+        "new_errors": 56,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.024066967178273297,
+          0.012083295717975083
+        ]
+      },
+      "any_known_difference": {
+        "pairs": 780,
+        "users": 374,
+        "old_correct": 458,
+        "new_correct": 450,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 35,
+        "new_errors": 43,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.0329271104469938,
+          0.012378164186281631
+        ]
+      },
+      "no_known_difference": {
+        "pairs": 320,
+        "users": 224,
+        "old_correct": 201,
+        "new_correct": 202,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 14,
+        "new_errors": 13,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.02830659033489222,
+          0.03573328267477193
+        ]
+      },
+      "upload_type": {
+        "pairs": 545,
+        "users": 313,
+        "old_correct": 310,
+        "new_correct": 304,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 23,
+        "new_errors": 29,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.03703875489589775,
+          0.014663072776280263
+        ]
+      },
+      "music_type": {
+        "pairs": 282,
+        "users": 182,
+        "old_correct": 176,
+        "new_correct": 169,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 13,
+        "new_errors": 20,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.06886125134721198,
+          0.013699806995245485
+        ]
+      },
+      "orientation": {
+        "pairs": 204,
+        "users": 153,
+        "old_correct": 123,
+        "new_correct": 124,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 12,
+        "new_errors": 11,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.04266423274904193,
+          0.050767895990883626
+        ]
+      },
+      "corrected_example": [
+        {
+          "user_id": 457,
+          "video_id": 84080,
+          "timestamp_ms": 1651203061770,
+          "long_view": 1,
+          "play_ms": 23435,
+          "C": 0.20381081737231171,
+          "with_fields": 0.20068074793588836,
+          "fields": {
+            "upload_type": "LongImport",
+            "music_type": "9.0",
+            "orientation": "landscape"
+          }
+        },
+        {
+          "user_id": 457,
+          "video_id": 3807459,
+          "timestamp_ms": 1651246588328,
+          "long_view": 0,
+          "play_ms": 2427,
+          "C": 0.2086201204527483,
+          "with_fields": 0.1639319691639108,
+          "fields": {
+            "upload_type": "LongImport",
+            "music_type": "4.0",
+            "orientation": "portrait"
+          }
+        }
+      ],
+      "new_error_example": [
+        {
+          "user_id": 157,
+          "video_id": 657669,
+          "timestamp_ms": 1650945593018,
+          "long_view": 1,
+          "play_ms": 9378,
+          "C": 0.2312218358303577,
+          "with_fields": 0.20488560484452709,
+          "fields": {
+            "upload_type": "ShortImport",
+            "music_type": "9.0",
+            "orientation": "portrait"
+          }
+        },
+        {
+          "user_id": 157,
+          "video_id": 2259906,
+          "timestamp_ms": 1650862176055,
+          "long_view": 0,
+          "play_ms": 2048,
+          "C": 0.22837747380803047,
+          "with_fields": 0.23507251375877242,
+          "fields": {
+            "upload_type": "Web",
+            "music_type": null,
+            "orientation": "portrait"
+          }
+        }
+      ]
+    }
+  },
+  "ffn_parameters": {
+    "independent": 4288,
+    "shared": 1072,
+    "centered": 5360,
+    "folded": 4288
+  },
+  "mean_relative_group_weight_distances": {
+    "independent": [
+      1.4347738027572632,
+      1.420688509941101
+    ],
+    "centered": [
+      0.42653688788414,
+      0.4075178802013397
+    ]
+  },
+  "folded_max_abs_logit_error": 0.0
+}

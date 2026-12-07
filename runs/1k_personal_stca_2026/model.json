@@ -1,0 +1,14 @@
+{
+  "seed": 2026,
+  "f2_sha256": "1f976bc7a254e45cfe9b971ee1a984729f34df4947477d7e2ad01203e52981ab",
+  "cache_manifest": "e6dd8cc7345fef88b50a25a6f554c94c33f34fa99150b5f8b960387853824487",
+  "shadow_cutoff_ms": 1650124800000,
+  "shadow_sha256": "935c072ed0d3c82bab10ca98ab486b1d5b6708b616cf3708b55000c7d07a1660",
+  "fit_rare_rows": 1222739,
+  "fit_personal_support": 468482,
+  "coefficient": 1.1169663598741912,
+  "l2": 0.0001,
+  "target": "long_view",
+  "training_loss_before": 0.4071742596316755,
+  "training_penalized_loss_after": 0.40655141808233475
+}

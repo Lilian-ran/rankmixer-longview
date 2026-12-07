@@ -1,0 +1,28 @@
+{
+  "crude": {
+    "under_5s": {
+      "exposures": 347215,
+      "users": 977,
+      "long_views": 84562,
+      "rate": 0.24354362570741472
+    },
+    "5s_to_under_18s": {
+      "exposures": 167109,
+      "users": 976,
+      "long_views": 57405,
+      "rate": 0.3435183024253631
+    }
+  },
+  "matched": {
+    "strata": 25049,
+    "users": 960,
+    "weight_per_arm": 138534,
+    "under_5s_rate": 0.2982346108365467,
+    "5s_to_under_18s_rate": 0.3303261284671708,
+    "difference": 0.03209151763062412,
+    "difference_user_bootstrap_95pct": [
+      0.028672847670403043,
+      0.035283903658830336
+    ]
+  }
+}

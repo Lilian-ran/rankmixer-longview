@@ -1,0 +1,529 @@
+{
+  "cohorts": {
+    "all": {
+      "rows": 100000,
+      "metrics": {
+        "independent": {
+          "auc": 0.8105453060783525,
+          "log_loss": 0.4522863008377842,
+          "gauc": 0.7290715254371514,
+          "gauc_users": 960,
+          "gauc_exposures": 99921
+        },
+        "shared": {
+          "auc": 0.8110957693467006,
+          "log_loss": 0.4513799060904052,
+          "gauc": 0.7291038527524527,
+          "gauc_users": 960,
+          "gauc_exposures": 99921
+        },
+        "centered": {
+          "auc": 0.8111280519624464,
+          "log_loss": 0.4514802162893868,
+          "gauc": 0.7296410574742246,
+          "gauc_users": 960,
+          "gauc_exposures": 99921
+        },
+        "offsets_disabled": {
+          "auc": 0.806101550937792,
+          "log_loss": 0.4603574745469762,
+          "gauc": 0.7269697036046399,
+          "gauc_users": 960,
+          "gauc_exposures": 99921
+        }
+      },
+      "differences": {}
+    },
+    "rare": {
+      "rows": 92491,
+      "metrics": {
+        "independent": {
+          "auc": 0.8135406913053735,
+          "log_loss": 0.44462401838298804,
+          "gauc": 0.73287244911864,
+          "gauc_users": 951,
+          "gauc_exposures": 92377
+        },
+        "shared": {
+          "auc": 0.8140131065371848,
+          "log_loss": 0.4437775974139854,
+          "gauc": 0.7327468230169465,
+          "gauc_users": 951,
+          "gauc_exposures": 92377
+        },
+        "centered": {
+          "auc": 0.8140775619910299,
+          "log_loss": 0.443820228833165,
+          "gauc": 0.7334821253682361,
+          "gauc_users": 951,
+          "gauc_exposures": 92377
+        },
+        "offsets_disabled": {
+          "auc": 0.8090552815001758,
+          "log_loss": 0.45277411425844843,
+          "gauc": 0.730635909843688,
+          "gauc_users": 951,
+          "gauc_exposures": 92377
+        }
+      },
+      "differences": {
+        "independent_to_centered": {
+          "delta": 0.0006096762495959651,
+          "user_bootstrap_95pct": [
+            -0.0003672454904110882,
+            0.0016578081654957412
+          ]
+        },
+        "shared_to_centered": {
+          "delta": 0.0007353023512895496,
+          "user_bootstrap_95pct": [
+            2.7028670492948495e-05,
+            0.0014544171293365746
+          ]
+        },
+        "independent_to_shared": {
+          "delta": -0.00012562610169358448,
+          "user_bootstrap_95pct": [
+            -0.0012500772128597865,
+            0.0010992391191316866
+          ]
+        }
+      }
+    },
+    "unseen": {
+      "rows": 75222,
+      "metrics": {
+        "independent": {
+          "auc": 0.814742918627642,
+          "log_loss": 0.4406616947885148,
+          "gauc": 0.7345621197359171,
+          "gauc_users": 938,
+          "gauc_exposures": 75068
+        },
+        "shared": {
+          "auc": 0.8151360098229093,
+          "log_loss": 0.43991939102300215,
+          "gauc": 0.7339231832094654,
+          "gauc_users": 938,
+          "gauc_exposures": 75068
+        },
+        "centered": {
+          "auc": 0.8152948918330717,
+          "log_loss": 0.43985320491014285,
+          "gauc": 0.734905855999405,
+          "gauc_users": 938,
+          "gauc_exposures": 75068
+        },
+        "offsets_disabled": {
+          "auc": 0.8104832744602675,
+          "log_loss": 0.4482995107749545,
+          "gauc": 0.7322958175637532,
+          "gauc_users": 938,
+          "gauc_exposures": 75068
+        }
+      },
+      "differences": {
+        "independent_to_centered": {
+          "delta": 0.0003437362634877907,
+          "user_bootstrap_95pct": [
+            -0.0007649906089916841,
+            0.0014336253399796326
+          ]
+        },
+        "shared_to_centered": {
+          "delta": 0.0009826727899395814,
+          "user_bootstrap_95pct": [
+            0.00020857126985648796,
+            0.001780223652289054
+          ]
+        },
+        "independent_to_shared": {
+          "delta": -0.0006389365264517907,
+          "user_bootstrap_95pct": [
+            -0.0018632152855918428,
+            0.0005735342518601826
+          ]
+        }
+      }
+    },
+    "one_to_nine": {
+      "rows": 17269,
+      "metrics": {
+        "independent": {
+          "auc": 0.8078223649373055,
+          "log_loss": 0.4618834952156635,
+          "gauc": 0.7182415170147964,
+          "gauc_users": 841,
+          "gauc_exposures": 16679
+        },
+        "shared": {
+          "auc": 0.8086374093657803,
+          "log_loss": 0.46058355034366,
+          "gauc": 0.720341344457193,
+          "gauc_users": 841,
+          "gauc_exposures": 16679
+        },
+        "centered": {
+          "auc": 0.8083108308725647,
+          "log_loss": 0.46110017981686807,
+          "gauc": 0.7187661217562263,
+          "gauc_users": 841,
+          "gauc_exposures": 16679
+        },
+        "offsets_disabled": {
+          "auc": 0.8021877485370114,
+          "log_loss": 0.472265029959148,
+          "gauc": 0.7132771267526193,
+          "gauc_users": 841,
+          "gauc_exposures": 16679
+        }
+      },
+      "differences": {}
+    },
+    "frequent": {
+      "rows": 7509,
+      "metrics": {
+        "independent": {
+          "auc": 0.7633531887651344,
+          "log_loss": 0.5466653348671558,
+          "gauc": 0.6666809274035626,
+          "gauc_users": 675,
+          "gauc_exposures": 6743
+        },
+        "shared": {
+          "auc": 0.7641465091027696,
+          "log_loss": 0.5450202219501387,
+          "gauc": 0.666553348569036,
+          "gauc_users": 675,
+          "gauc_exposures": 6743
+        },
+        "centered": {
+          "auc": 0.7640331998456444,
+          "log_loss": 0.5458309820123074,
+          "gauc": 0.6700177233591457,
+          "gauc_users": 675,
+          "gauc_exposures": 6743
+        },
+        "offsets_disabled": {
+          "auc": 0.7576180449930296,
+          "log_loss": 0.5537643964335417,
+          "gauc": 0.6673371286656137,
+          "gauc_users": 675,
+          "gauc_exposures": 6743
+        }
+      },
+      "differences": {}
+    }
+  },
+  "pairs": {
+    "shared": {
+      "all": {
+        "pairs": 1100,
+        "users": 460,
+        "old_correct": 654,
+        "new_correct": 650,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 41,
+        "new_errors": 45,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.019786973189614396,
+          0.011568170212086865
+        ]
+      },
+      "any_known_difference": {
+        "pairs": 780,
+        "users": 374,
+        "old_correct": 465,
+        "new_correct": 462,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 27,
+        "new_errors": 30,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.022459301164375643,
+          0.017246001664047307
+        ]
+      },
+      "no_known_difference": {
+        "pairs": 320,
+        "users": 224,
+        "old_correct": 189,
+        "new_correct": 188,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 14,
+        "new_errors": 15,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.03726998316596041,
+          0.03134796238244514
+        ]
+      },
+      "upload_type": {
+        "pairs": 545,
+        "users": 313,
+        "old_correct": 324,
+        "new_correct": 317,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 18,
+        "new_errors": 25,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.03649969252159033,
+          0.012682312252964421
+        ]
+      },
+      "music_type": {
+        "pairs": 282,
+        "users": 182,
+        "old_correct": 178,
+        "new_correct": 172,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 7,
+        "new_errors": 13,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.052434784316806794,
+          0.00749134071132888
+        ]
+      },
+      "orientation": {
+        "pairs": 204,
+        "users": 153,
+        "old_correct": 117,
+        "new_correct": 124,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 13,
+        "new_errors": 6,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.00966183574879227,
+          0.08080808080808081
+        ]
+      },
+      "corrected_example": [
+        {
+          "user_id": 973,
+          "video_id": 319580,
+          "timestamp_ms": 1651126848326,
+          "long_view": 1,
+          "play_ms": 89388,
+          "C": 0.05634543220656986,
+          "with_fields": 0.074473747437734,
+          "fields": {
+            "upload_type": "LongImport",
+            "music_type": "9.0",
+            "orientation": "landscape"
+          }
+        },
+        {
+          "user_id": 973,
+          "video_id": 3327066,
+          "timestamp_ms": 1651206076070,
+          "long_view": 0,
+          "play_ms": 0,
+          "C": 0.06751466115816325,
+          "with_fields": 0.05920596853905713,
+          "fields": {
+            "upload_type": "Kmovie",
+            "music_type": "9.0",
+            "orientation": "portrait"
+          }
+        }
+      ],
+      "new_error_example": [
+        {
+          "user_id": 884,
+          "video_id": 4007689,
+          "timestamp_ms": 1650838831190,
+          "long_view": 1,
+          "play_ms": 44905,
+          "C": 0.37044267141033693,
+          "with_fields": 0.3634098419020512,
+          "fields": {
+            "upload_type": "Web",
+            "music_type": null,
+            "orientation": "portrait"
+          }
+        },
+        {
+          "user_id": 884,
+          "video_id": 1413330,
+          "timestamp_ms": 1650839322690,
+          "long_view": 0,
+          "play_ms": 4555,
+          "C": 0.3668552991134743,
+          "with_fields": 0.3993415010034169,
+          "fields": {
+            "upload_type": "LongImport",
+            "music_type": "9.0",
+            "orientation": "portrait"
+          }
+        }
+      ]
+    },
+    "centered": {
+      "all": {
+        "pairs": 1100,
+        "users": 460,
+        "old_correct": 654,
+        "new_correct": 643,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 32,
+        "new_errors": 43,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.02531645569620253,
+          0.0037105751391465678
+        ]
+      },
+      "any_known_difference": {
+        "pairs": 780,
+        "users": 374,
+        "old_correct": 465,
+        "new_correct": 457,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 21,
+        "new_errors": 29,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.02717905022391021,
+          0.007595660495713569
+        ]
+      },
+      "no_known_difference": {
+        "pairs": 320,
+        "users": 224,
+        "old_correct": 189,
+        "new_correct": 186,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 11,
+        "new_errors": 14,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.04024819747750743,
+          0.02154687499999995
+        ]
+      },
+      "upload_type": {
+        "pairs": 545,
+        "users": 313,
+        "old_correct": 324,
+        "new_correct": 316,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 16,
+        "new_errors": 24,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.03788238852402351,
+          0.009177296135875295
+        ]
+      },
+      "music_type": {
+        "pairs": 282,
+        "users": 182,
+        "old_correct": 178,
+        "new_correct": 170,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 6,
+        "new_errors": 14,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.058823529411764705,
+          0.0
+        ]
+      },
+      "orientation": {
+        "pairs": 204,
+        "users": 153,
+        "old_correct": 117,
+        "new_correct": 119,
+        "old_ties": 0,
+        "new_ties": 0,
+        "corrected": 7,
+        "new_errors": 5,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.022729867164798672,
+          0.04434046237136026
+        ]
+      },
+      "corrected_example": [
+        {
+          "user_id": 973,
+          "video_id": 319580,
+          "timestamp_ms": 1651126848326,
+          "long_view": 1,
+          "play_ms": 89388,
+          "C": 0.05634543220656986,
+          "with_fields": 0.06683331840994067,
+          "fields": {
+            "upload_type": "LongImport",
+            "music_type": "9.0",
+            "orientation": "landscape"
+          }
+        },
+        {
+          "user_id": 973,
+          "video_id": 3327066,
+          "timestamp_ms": 1651206076070,
+          "long_view": 0,
+          "play_ms": 0,
+          "C": 0.06751466115816325,
+          "with_fields": 0.05402032161960583,
+          "fields": {
+            "upload_type": "Kmovie",
+            "music_type": "9.0",
+            "orientation": "portrait"
+          }
+        }
+      ],
+      "new_error_example": [
+        {
+          "user_id": 969,
+          "video_id": 3318499,
+          "timestamp_ms": 1650796789680,
+          "long_view": 1,
+          "play_ms": 18127,
+          "C": 0.28818826783438917,
+          "with_fields": 0.2716057228992164,
+          "fields": {
+            "upload_type": "ShortImport",
+            "music_type": "9.0",
+            "orientation": "portrait"
+          }
+        },
+        {
+          "user_id": 969,
+          "video_id": 3788637,
+          "timestamp_ms": 1650796130690,
+          "long_view": 0,
+          "play_ms": 2821,
+          "C": 0.269776395957741,
+          "with_fields": 0.2891554733174635,
+          "fields": {
+            "upload_type": "Kmovie",
+            "music_type": "4.0",
+            "orientation": "portrait"
+          }
+        }
+      ]
+    }
+  },
+  "ffn_parameters": {
+    "independent": 4288,
+    "shared": 1072,
+    "centered": 5360,
+    "folded": 4288
+  },
+  "mean_relative_group_weight_distances": {
+    "independent": [
+      1.4243974685668945,
+      1.4422565698623657
+    ],
+    "centered": [
+      0.3801678419113159,
+      0.37702563405036926
+    ]
+  },
+  "folded_max_abs_logit_error": 0.0
+}

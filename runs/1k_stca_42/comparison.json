@@ -1,0 +1,305 @@
+{
+  "seed": 42,
+  "configs": {
+    "simple": {
+      "history_method": "tag_only",
+      "seed": 42,
+      "epochs": 3,
+      "batch_size": 2048,
+      "optimizer": "AdamW",
+      "learning_rate": 0.002,
+      "weight_decay": 0.01,
+      "width": 16,
+      "history_length": 16,
+      "num_users": 1000,
+      "num_video_embeddings": 78327,
+      "manifest_sha256": "e6dd8cc7345fef88b50a25a6f554c94c33f34fa99150b5f8b960387853824487",
+      "device": "cpu",
+      "threads": 3
+    },
+    "stca": {
+      "history_method": "stca",
+      "seed": 42,
+      "epochs": 3,
+      "batch_size": 2048,
+      "optimizer": "AdamW",
+      "learning_rate": 0.002,
+      "weight_decay": 0.01,
+      "width": 16,
+      "history_length": 16,
+      "num_users": 1000,
+      "num_video_embeddings": 78327,
+      "manifest_sha256": "e6dd8cc7345fef88b50a25a6f554c94c33f34fa99150b5f8b960387853824487",
+      "device": "cpu",
+      "threads": 3
+    }
+  },
+  "design": "Both candidates scored with the earlier record's user, scene and model-visible history.",
+  "pointwise_sample_count": 100000,
+  "pointwise_validation": {
+    "simple": {
+      "auc": 0.8031900179469099,
+      "log_loss": 0.45886466011755744
+    },
+    "stca": {
+      "auc": 0.804197778471042,
+      "log_loss": 0.458243759916303
+    }
+  },
+  "comparison": "before = simple, after = STCA; strict positive signed long-view probability margin is correct.",
+  "groups": {
+    "overall": {
+      "pairs": 2665,
+      "users": 381,
+      "before": {
+        "correct": 1501,
+        "wrong": 1156,
+        "ties": 8
+      },
+      "after": {
+        "correct": 1495,
+        "wrong": 1162,
+        "ties": 8
+      },
+      "corrected": 133,
+      "new_errors": 139,
+      "net_correct": -6,
+      "direction_reversals": 272,
+      "accuracy_change": -0.00225140712945591,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.01987913904862239,
+        0.008540598348562014
+      ]
+    },
+    "mixed": {
+      "pairs": 286,
+      "users": 108,
+      "before": {
+        "correct": 166,
+        "wrong": 120,
+        "ties": 0
+      },
+      "after": {
+        "correct": 163,
+        "wrong": 123,
+        "ties": 0
+      },
+      "corrected": 14,
+      "new_errors": 17,
+      "net_correct": -3,
+      "direction_reversals": 31,
+      "accuracy_change": -0.01048951048951049,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.07693452380952381,
+        0.021630531630531583
+      ]
+    },
+    "clear_recent_primary": {
+      "pairs": 131,
+      "users": 11,
+      "before": {
+        "correct": 74,
+        "wrong": 57,
+        "ties": 0
+      },
+      "after": {
+        "correct": 78,
+        "wrong": 53,
+        "ties": 0
+      },
+      "corrected": 9,
+      "new_errors": 5,
+      "net_correct": 4,
+      "direction_reversals": 14,
+      "accuracy_change": 0.030534351145038167,
+      "accuracy_change_95pct_user_bootstrap": [
+        0.0,
+        0.05454545454545454
+      ],
+      "user_contributions": {
+        "user_count": 11,
+        "users_net_positive": 2,
+        "users_net_negative": 0,
+        "users_net_zero": 9,
+        "equal_weight_per_user_accuracy_change": 0.008682983682983682,
+        "largest_by_pair_count": {
+          "user_id": 4,
+          "pairs": 104,
+          "net_correct": 3
+        },
+        "all_other_users": {
+          "users": 10,
+          "pairs": 27,
+          "net_correct": 1
+        }
+      }
+    },
+    "exclusive_exploratory": {
+      "pairs": 14,
+      "users": 6,
+      "before": {
+        "correct": 8,
+        "wrong": 6,
+        "ties": 0
+      },
+      "after": {
+        "correct": 8,
+        "wrong": 6,
+        "ties": 0
+      },
+      "corrected": 1,
+      "new_errors": 1,
+      "net_correct": 0,
+      "direction_reversals": 2,
+      "accuracy_change": 0.0,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.42857142857142855,
+        0.10714285714285714
+      ]
+    }
+  },
+  "boundary_omission_diagnostics": {
+    "overall": {
+      "pairs_with_any_history_omitted": 1215
+    },
+    "mixed": {
+      "pairs_with_any_history_omitted": 144,
+      "cohort_pairs_still_meeting_rule_in_model_input": 286,
+      "pairs_newly_meeting_rule_in_model_input": 0
+    },
+    "clear_recent_primary": {
+      "pairs_with_any_history_omitted": 31,
+      "cohort_pairs_still_meeting_rule_in_model_input": 131,
+      "pairs_newly_meeting_rule_in_model_input": 0
+    },
+    "exclusive_exploratory": {
+      "pairs_with_any_history_omitted": 4,
+      "cohort_pairs_still_meeting_rule_in_model_input": 13,
+      "pairs_newly_meeting_rule_in_model_input": 4
+    }
+  },
+  "mechanism": {
+    "comparison": "before = trained STCA, after = same weights with both attention layers uniform.",
+    "clear_recent_primary": {
+      "pairs": 131,
+      "users": 11,
+      "before": {
+        "correct": 78,
+        "wrong": 53,
+        "ties": 0
+      },
+      "after": {
+        "correct": 79,
+        "wrong": 52,
+        "ties": 0
+      },
+      "corrected": 7,
+      "new_errors": 6,
+      "net_correct": 1,
+      "direction_reversals": 13,
+      "accuracy_change": 0.007633587786259542,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.07149470899470899,
+        0.11764705882352941
+      ]
+    }
+  },
+  "primary_examples": {
+    "corrected": {
+      "tab": 1,
+      "two_prior_records": [
+        {
+          "user_id": 4,
+          "video_id": 1160527,
+          "timestamp_ms": 1650642427051,
+          "long_view": 1,
+          "play_ms": 23389
+        },
+        {
+          "user_id": 4,
+          "video_id": 4358929,
+          "timestamp_ms": 1650642444935,
+          "long_view": 0,
+          "play_ms": 4925
+        }
+      ],
+      "both_prior_records_visible_to_model": true,
+      "actual_visible_history_count": 16,
+      "candidates_in_observed_order": [
+        {
+          "user_id": 4,
+          "video_id": 583084,
+          "timestamp_ms": 1650642468704,
+          "long_view": 0,
+          "play_ms": 3063,
+          "scores": {
+            "simple": 0.2715584397701955,
+            "stca": 0.2847537798454575,
+            "stca_uniform_attention": 0.2903539534751061
+          }
+        },
+        {
+          "user_id": 4,
+          "video_id": 2055627,
+          "timestamp_ms": 1650642473959,
+          "long_view": 1,
+          "play_ms": 56103,
+          "scores": {
+            "simple": 0.2297641385790016,
+            "stca": 0.2957094401858809,
+            "stca_uniform_attention": 0.34731159515580157
+          }
+        }
+      ]
+    },
+    "new_error": {
+      "tab": 1,
+      "two_prior_records": [
+        {
+          "user_id": 4,
+          "video_id": 2879313,
+          "timestamp_ms": 1650980692861,
+          "long_view": 1,
+          "play_ms": 22229
+        },
+        {
+          "user_id": 4,
+          "video_id": 1189479,
+          "timestamp_ms": 1650980699727,
+          "long_view": 0,
+          "play_ms": 4306
+        }
+      ],
+      "both_prior_records_visible_to_model": true,
+      "actual_visible_history_count": 15,
+      "candidates_in_observed_order": [
+        {
+          "user_id": 4,
+          "video_id": 2477388,
+          "timestamp_ms": 1650980722714,
+          "long_view": 0,
+          "play_ms": 12992,
+          "scores": {
+            "simple": 0.25152061393848063,
+            "stca": 0.40004163860825065,
+            "stca_uniform_attention": 0.3865236275619404
+          }
+        },
+        {
+          "user_id": 4,
+          "video_id": 118066,
+          "timestamp_ms": 1650980727114,
+          "long_view": 1,
+          "play_ms": 20606,
+          "scores": {
+            "simple": 0.26585711245309,
+            "stca": 0.36225030204980285,
+            "stca_uniform_attention": 0.35008619955952647
+          }
+        }
+      ]
+    }
+  },
+  "example_rule": "Within each strict reversal direction choose the margin change nearest that direction's median.",
+  "uncertainty": "Within each group resample users, keeping all their pairs together, 2000 times with seed 42. Accuracy changes are fractions; intervals are conditional on these checkpoints."
+}

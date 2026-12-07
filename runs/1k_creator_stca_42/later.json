@@ -1,0 +1,90 @@
+{
+  "seed": 42,
+  "window": {
+    "regular_rows": 3734496,
+    "window_users": 996,
+    "first_observed_local_time": "2022-04-30T00:00:00.239000+08:00",
+    "last_observed_local_time": "2022-05-08T23:52:09.022000+08:00",
+    "rows_by_log_date": {
+      "20220430": 434330,
+      "20220501": 442050,
+      "20220502": 426078,
+      "20220503": 436388,
+      "20220504": 409114,
+      "20220505": 384866,
+      "20220506": 397627,
+      "20220507": 389784,
+      "20220508": 414259
+    },
+    "selection": "is_rand=0, log date 20220430..20220508, Asia/Shanghai time in [Apr 30 00:00, May 09 00:00).",
+    "window_ending_note": "The recorded first and last instants give actual data coverage.",
+    "pointwise_rows": 100000,
+    "pair_count": 2040,
+    "pair_users": 442,
+    "cohort_sha256": "fcc476ab315c86ddb1f91eec1a25b26b3537385af6b015db15731b9d688e1a47",
+    "pairs_across_local_midnight": 1,
+    "carryover_rows": 16857,
+    "fixed_sample_seed": 42
+  },
+  "pointwise": {
+    "E": {
+      "auc": 0.8079187318931231,
+      "log_loss": 0.45087016637820204,
+      "gauc": 0.7204663797756554,
+      "gauc_users": 980,
+      "gauc_exposures": 99894
+    },
+    "F": {
+      "auc": 0.8093726986543796,
+      "log_loss": 0.44857925345376193,
+      "gauc": 0.7223025345508672,
+      "gauc_users": 980,
+      "gauc_exposures": 99894
+    }
+  },
+  "gauc_F_minus_E": {
+    "delta": 0.0018361547752116147,
+    "user_bootstrap_95pct": [
+      0.000811252171178307,
+      0.0027838468532286145
+    ]
+  },
+  "pairs_E_to_F": {
+    "pairs": 2040,
+    "users": 442,
+    "before": {
+      "correct": 1143,
+      "wrong": 890,
+      "ties": 7
+    },
+    "after": {
+      "correct": 1153,
+      "wrong": 885,
+      "ties": 2
+    },
+    "corrected": 132,
+    "new_errors": 124,
+    "net_correct": 10,
+    "direction_reversals": 256,
+    "accuracy_change": 0.004901960784313725,
+    "accuracy_change_95pct_user_bootstrap": [
+      -0.010197052347112401,
+      0.023647006512397446
+    ]
+  },
+  "improved_vs_E": {
+    "auc": true,
+    "gauc": true,
+    "log_loss": true,
+    "overall_pair_accuracy": true
+  },
+  "all_four_improved": true,
+  "controls": {
+    "creator_snapshot_local_time": "2022-04-22T00:00:00+08:00",
+    "snapshot_verified_against_original_rows": 1031,
+    "features": "Original frozen STCA weights, video embedding IDs, static catalog and fitted creator head; only strictly earlier observed histories advance.",
+    "history": "Use at most 16 earlier records in complete tied-timestamp groups. Both pair scores share the first anchor snapshot, including its page.",
+    "window_status": "Later-window replication. Earlier project work had examined this period.",
+    "uncertainty": "GAUC and paired accuracy intervals resample users together 2000 times conditional on the frozen models."
+  }
+}

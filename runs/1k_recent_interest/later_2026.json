@@ -1,0 +1,320 @@
+{
+  "cohorts": {
+    "all": {
+      "rows": 100000,
+      "scores": {
+        "A": {
+          "auc": 0.8105599780722236,
+          "log_loss": 0.4475907170357312,
+          "gauc": 0.7240196818046676,
+          "gauc_users": 980,
+          "gauc_exposures": 99894
+        },
+        "B": {
+          "auc": 0.8115401302396021,
+          "log_loss": 0.4466667963603749,
+          "gauc": 0.7258185633479629,
+          "gauc_users": 980,
+          "gauc_exposures": 99894
+        },
+        "C": {
+          "auc": 0.8124375186663876,
+          "log_loss": 0.44599136951457147,
+          "gauc": 0.727927287570943,
+          "gauc_users": 980,
+          "gauc_exposures": 99894
+        },
+        "C_without_recent_at_inference": {
+          "auc": 0.8008527322092249,
+          "log_loss": 0.46887451482381437,
+          "gauc": 0.7108212116742195,
+          "gauc_users": 980,
+          "gauc_exposures": 99894
+        }
+      }
+    },
+    "rare": {
+      "rows": 95882,
+      "scores": {
+        "A": {
+          "auc": 0.8118120755612863,
+          "log_loss": 0.4435563997374008,
+          "gauc": 0.7260924382237757,
+          "gauc_users": 976,
+          "gauc_exposures": 95725
+        },
+        "B": {
+          "auc": 0.812745661069266,
+          "log_loss": 0.44267002052669635,
+          "gauc": 0.7278500944453455,
+          "gauc_users": 976,
+          "gauc_exposures": 95725
+        },
+        "C": {
+          "auc": 0.8136256557580732,
+          "log_loss": 0.44200945196226565,
+          "gauc": 0.7299281161101443,
+          "gauc_users": 976,
+          "gauc_exposures": 95725
+        },
+        "C_without_recent_at_inference": {
+          "auc": 0.8021487170737913,
+          "log_loss": 0.46441102648297494,
+          "gauc": 0.71294404520614,
+          "gauc_users": 976,
+          "gauc_exposures": 95725
+        }
+      },
+      "intervals": {
+        "A_to_B": {
+          "delta": 0.0017576562215699026,
+          "user_bootstrap_95pct": [
+            0.0009468950889874245,
+            0.002577581337917356
+          ]
+        },
+        "B_to_C": {
+          "delta": 0.0020780216647987406,
+          "user_bootstrap_95pct": [
+            0.0009161209451805879,
+            0.003307299606003258
+          ]
+        },
+        "A_to_C": {
+          "delta": 0.0038356778863686434,
+          "user_bootstrap_95pct": [
+            0.002482527857477594,
+            0.005223102832513412
+          ]
+        }
+      }
+    },
+    "unseen": {
+      "rows": 85221,
+      "scores": {
+        "A": {
+          "auc": 0.8114875201040183,
+          "log_loss": 0.44247539941694325,
+          "gauc": 0.7271732631455491,
+          "gauc_users": 969,
+          "gauc_exposures": 85053
+        },
+        "B": {
+          "auc": 0.8124437449952903,
+          "log_loss": 0.44156901332022497,
+          "gauc": 0.7289821374819507,
+          "gauc_users": 969,
+          "gauc_exposures": 85053
+        },
+        "C": {
+          "auc": 0.8134586856535494,
+          "log_loss": 0.4407717672771219,
+          "gauc": 0.7312401494963994,
+          "gauc_users": 969,
+          "gauc_exposures": 85053
+        },
+        "C_without_recent_at_inference": {
+          "auc": 0.8017395519636585,
+          "log_loss": 0.4628365351311513,
+          "gauc": 0.7138215086796595,
+          "gauc_users": 969,
+          "gauc_exposures": 85053
+        }
+      },
+      "intervals": {
+        "A_to_B": {
+          "delta": 0.0018088743364015395,
+          "user_bootstrap_95pct": [
+            0.0009117011986513572,
+            0.0026931498531608763
+          ]
+        },
+        "B_to_C": {
+          "delta": 0.002258012014448593,
+          "user_bootstrap_95pct": [
+            0.0008493447536617498,
+            0.0036706573229876075
+          ]
+        },
+        "A_to_C": {
+          "delta": 0.004066886350850133,
+          "user_bootstrap_95pct": [
+            0.0026193860626584,
+            0.005559909183946734
+          ]
+        }
+      }
+    },
+    "one_to_nine": {
+      "rows": 10661,
+      "scores": {
+        "A": {
+          "auc": 0.814477574862623,
+          "log_loss": 0.452197608658677,
+          "gauc": 0.7136599472957605,
+          "gauc_users": 719,
+          "gauc_exposures": 9499
+        },
+        "B": {
+          "auc": 0.8151624623418429,
+          "log_loss": 0.4514711588010317,
+          "gauc": 0.7148088782919694,
+          "gauc_users": 719,
+          "gauc_exposures": 9499
+        },
+        "C": {
+          "auc": 0.8151059506902322,
+          "log_loss": 0.4519031511042441,
+          "gauc": 0.7148037082726724,
+          "gauc_users": 719,
+          "gauc_exposures": 9499
+        },
+        "C_without_recent_at_inference": {
+          "auc": 0.8052389630480388,
+          "log_loss": 0.47699706226702543,
+          "gauc": 0.7021952298829319,
+          "gauc_users": 719,
+          "gauc_exposures": 9499
+        }
+      }
+    },
+    "frequent": {
+      "rows": 4118,
+      "scores": {
+        "A": {
+          "auc": 0.7688498250310263,
+          "log_loss": 0.5415242797357097,
+          "gauc": 0.674532593361876,
+          "gauc_users": 475,
+          "gauc_exposures": 3144
+        },
+        "B": {
+          "auc": 0.7708103270024054,
+          "log_loss": 0.5397262573814464,
+          "gauc": 0.6800235106357413,
+          "gauc_users": 475,
+          "gauc_exposures": 3144
+        },
+        "C": {
+          "auc": 0.7716955311950309,
+          "log_loss": 0.5387048757676532,
+          "gauc": 0.6763440623503206,
+          "gauc_users": 475,
+          "gauc_exposures": 3144
+        },
+        "C_without_recent_at_inference": {
+          "auc": 0.7583439171088371,
+          "log_loss": 0.5728007384994726,
+          "gauc": 0.6685052279125023,
+          "gauc_users": 475,
+          "gauc_exposures": 3144
+        }
+      }
+    },
+    "unseen_with_recent": {
+      "rows": 79827,
+      "scores": {
+        "A": {
+          "auc": 0.8134018094077504,
+          "log_loss": 0.4338138499469559,
+          "gauc": 0.729280372160499,
+          "gauc_users": 961,
+          "gauc_exposures": 79619
+        },
+        "B": {
+          "auc": 0.8143901476127119,
+          "log_loss": 0.43289847419523814,
+          "gauc": 0.7310200404551205,
+          "gauc_users": 961,
+          "gauc_exposures": 79619
+        },
+        "C": {
+          "auc": 0.8143227227406898,
+          "log_loss": 0.4330604519937959,
+          "gauc": 0.7306738535330565,
+          "gauc_users": 961,
+          "gauc_exposures": 79619
+        },
+        "C_without_recent_at_inference": {
+          "auc": 0.8031164049464051,
+          "log_loss": 0.45661616098058294,
+          "gauc": 0.7155186517189366,
+          "gauc_users": 961,
+          "gauc_exposures": 79619
+        }
+      }
+    }
+  },
+  "matched_pairs": {
+    "total": 1107,
+    "users": 514,
+    "correct": {
+      "A": 663,
+      "B": 662,
+      "C": 670,
+      "C_without_recent_at_inference": 604
+    },
+    "ties": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "C_without_recent_at_inference": 0
+    },
+    "corrected": {
+      "count": 65,
+      "example": [
+        {
+          "user_id": 260,
+          "video_id": 3336596,
+          "timestamp_ms": 1651973070443,
+          "long_view": 1,
+          "play_ms": 9919,
+          "B": 0.21392948874690002,
+          "C": 0.2316004424286257,
+          "recent_feedback": true
+        },
+        {
+          "user_id": 260,
+          "video_id": 4078589,
+          "timestamp_ms": 1651923428601,
+          "long_view": 0,
+          "play_ms": 2481,
+          "B": 0.24345031277906715,
+          "C": 0.21697444436992136,
+          "recent_feedback": true
+        }
+      ]
+    },
+    "new_error": {
+      "count": 57,
+      "example": [
+        {
+          "user_id": 344,
+          "video_id": 672439,
+          "timestamp_ms": 1651894979488,
+          "long_view": 1,
+          "play_ms": 27464,
+          "B": 0.6125601442511204,
+          "C": 0.6156482929749417,
+          "recent_feedback": true
+        },
+        {
+          "user_id": 344,
+          "video_id": 1969648,
+          "timestamp_ms": 1651906920943,
+          "long_view": 0,
+          "play_ms": 2057,
+          "B": 0.6074801336391167,
+          "C": 0.6532358259177267,
+          "recent_feedback": false
+        }
+      ]
+    }
+  },
+  "unseen_B_to_C_by_recent_availability": {
+    "both_recent": -0.00032567229969136195,
+    "neither_recent": 4.884291990328101e-05,
+    "one_recent": 0.0025348413942366693,
+    "total": 0.0022580120144485884
+  }
+}

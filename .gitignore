@@ -1,0 +1,9 @@
+data/
+__pycache__/
+*.pyc
+*.pt
+*.npy
+*.npz
+*.parquet
+.venv/
+runs/local*/

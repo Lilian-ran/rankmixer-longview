@@ -1,0 +1,208 @@
+{
+  "design": "Same original adjacent validation pairs. Both candidates use the earlier exposure's user, tab, history IDs and available feedback. The labels were observed at two different exposure times.",
+  "accuracy_definition": "Long-view candidate scored strictly higher. Ties are counted separately. Change is feedback minus baseline in absolute rate units.",
+  "bootstrap": "Paired cluster bootstrap by user, 2000 replicates, seed 42, pair-weighted accuracy change.",
+  "overall": {
+    "pairs": 2493,
+    "users": 1997,
+    "baseline": {
+      "correct": 1481,
+      "wrong": 1012,
+      "ties": 0
+    },
+    "feedback": {
+      "correct": 1488,
+      "wrong": 1005,
+      "ties": 0
+    },
+    "wrong_to_correct": 69,
+    "correct_to_wrong": 62,
+    "accuracy_change": 0.002807862013638187,
+    "accuracy_change_95pct_user_bootstrap": [
+      -0.006002461032451412,
+      0.01201453763747266
+    ]
+  },
+  "mixed_history": {
+    "pairs": 551,
+    "users": 515,
+    "baseline": {
+      "correct": 324,
+      "wrong": 227,
+      "ties": 0
+    },
+    "feedback": {
+      "correct": 324,
+      "wrong": 227,
+      "ties": 0
+    },
+    "wrong_to_correct": 16,
+    "correct_to_wrong": 16,
+    "accuracy_change": 0.0,
+    "accuracy_change_95pct_user_bootstrap": [
+      -0.02,
+      0.021583706008166434
+    ]
+  },
+  "mixed_history_recency": {
+    "both_histories_within_30_minutes": 24,
+    "latest_history_within_30_minutes": 119,
+    "median_minutes_since_latest_history": 325.60665,
+    "median_minutes_since_older_history": 1380.7196
+  },
+  "other_history": {
+    "pairs": 1942,
+    "users": 1630,
+    "baseline": {
+      "correct": 1157,
+      "wrong": 785,
+      "ties": 0
+    },
+    "feedback": {
+      "correct": 1164,
+      "wrong": 778,
+      "ties": 0
+    },
+    "wrong_to_correct": 53,
+    "correct_to_wrong": 46,
+    "accuracy_change": 0.003604531410916581,
+    "accuracy_change_95pct_user_bootstrap": [
+      -0.006740032886210472,
+      0.014347599894892076
+    ]
+  },
+  "example_rule": "In each mixed-history category, choose the pair closest to that category's median change in signed margin.",
+  "mixed_history_examples": {
+    "corrected": {
+      "user_id": 7668,
+      "date": 20220423,
+      "tab": 1,
+      "mixed_history": true,
+      "shared_history": [
+        {
+          "video_id": 5374,
+          "time_ms": 1650671593058,
+          "state": "completed_no_long_view",
+          "play_time_ms_if_available": 1825
+        },
+        {
+          "video_id": 4946,
+          "time_ms": 1650671893796,
+          "state": "completed_long_view",
+          "play_time_ms_if_available": 32454
+        }
+      ],
+      "candidates_in_observed_order": [
+        {
+          "video_id": 2535,
+          "time_ms": 1650672347933,
+          "duration_ms": 71433,
+          "play_time_ms": 18562,
+          "long_view": 1,
+          "baseline_score": 0.6181686520576477,
+          "feedback_score": 0.5586939454078674
+        },
+        {
+          "video_id": 4276,
+          "time_ms": 1650672932831,
+          "duration_ms": 11633,
+          "play_time_ms": 2654,
+          "long_view": 0,
+          "baseline_score": 0.6189864277839661,
+          "feedback_score": 0.5321708917617798
+        }
+      ]
+    },
+    "new_error": {
+      "user_id": 12865,
+      "date": 20220428,
+      "tab": 1,
+      "mixed_history": true,
+      "shared_history": [
+        {
+          "video_id": 627,
+          "time_ms": 1651060154504,
+          "state": "completed_no_long_view",
+          "play_time_ms_if_available": 1720
+        },
+        {
+          "video_id": 324,
+          "time_ms": 1651127533202,
+          "state": "completed_long_view",
+          "play_time_ms_if_available": 126044
+        }
+      ],
+      "candidates_in_observed_order": [
+        {
+          "video_id": 2949,
+          "time_ms": 1651141543818,
+          "duration_ms": 46033,
+          "play_time_ms": 1296,
+          "long_view": 0,
+          "baseline_score": 0.6709217429161072,
+          "feedback_score": 0.662589967250824
+        },
+        {
+          "video_id": 6876,
+          "time_ms": 1651141618137,
+          "duration_ms": 36202,
+          "play_time_ms": 37177,
+          "long_view": 1,
+          "baseline_score": 0.671723484992981,
+          "feedback_score": 0.6399191617965698
+        }
+      ]
+    },
+    "still_wrong": {
+      "user_id": 3099,
+      "date": 20220424,
+      "tab": 1,
+      "mixed_history": true,
+      "shared_history": [
+        {
+          "video_id": 3159,
+          "time_ms": 1650787335366,
+          "state": "completed_long_view",
+          "play_time_ms_if_available": 25266
+        },
+        {
+          "video_id": 4955,
+          "time_ms": 1650787692844,
+          "state": "completed_no_long_view",
+          "play_time_ms_if_available": 3028
+        }
+      ],
+      "candidates_in_observed_order": [
+        {
+          "video_id": 3210,
+          "time_ms": 1650787815524,
+          "duration_ms": 60966,
+          "play_time_ms": 32889,
+          "long_view": 1,
+          "baseline_score": 0.2725329101085663,
+          "feedback_score": 0.26697438955307007
+        },
+        {
+          "video_id": 2140,
+          "time_ms": 1650788246889,
+          "duration_ms": 166483,
+          "play_time_ms": 4341,
+          "long_view": 0,
+          "baseline_score": 0.2961159944534302,
+          "feedback_score": 0.2914385199546814
+        }
+      ]
+    }
+  },
+  "mixed_history_feedback_swap": {
+    "design": "Freeze the feedback checkpoint and swap only the two known feedback-state IDs while retaining both historical video IDs and their order. Diagnostic perturbation on mixed-history pairs.",
+    "pairs": 551,
+    "users": 515,
+    "original_correct": 324,
+    "swapped_correct": 321,
+    "swapped_ties": 0,
+    "original_correct_swapped_wrong": 9,
+    "original_wrong_swapped_correct": 6,
+    "median_absolute_margin_change": 0.006837666034698486
+  }
+}

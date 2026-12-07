@@ -1,0 +1,412 @@
+{
+  "seed": 42,
+  "pointwise_validation": {
+    "tag_only_h2": {
+      "auc": 0.7526570156236551,
+      "log_loss": 0.5310017466545105,
+      "parameters": 564145
+    },
+    "stca_h2": {
+      "auc": 0.753111631943851,
+      "log_loss": 0.5304216146469116,
+      "parameters": 567985
+    },
+    "tag_only_h16": {
+      "auc": 0.758177544195615,
+      "log_loss": 0.5252030491828918,
+      "parameters": 564145
+    },
+    "stca_h16": {
+      "auc": 0.7578129356320448,
+      "log_loss": 0.5250301361083984,
+      "parameters": 567985
+    }
+  },
+  "design": "Both candidates are scored at the earlier exposure. Group membership is fixed from the last two histories.",
+  "effect_units": "Accuracy changes are differences in fractions. Strictly higher long-view score counts as correct, ties are separate.",
+  "interaction": "(STCA16 - STCA2) - (simple16 - simple2), computed on per-pair correctness.",
+  "uncertainty": "Paired cluster bootstrap, 2000 user-level resamples per group, seed 42. Intervals describe validation sampling conditional on trained checkpoints.",
+  "overall": {
+    "pairs": 2493,
+    "users": 1997,
+    "counts": {
+      "tag_only_h2": {
+        "correct": 1491,
+        "wrong": 1002,
+        "ties": 0
+      },
+      "stca_h2": {
+        "correct": 1500,
+        "wrong": 993,
+        "ties": 0
+      },
+      "tag_only_h16": {
+        "correct": 1493,
+        "wrong": 1000,
+        "ties": 0
+      },
+      "stca_h16": {
+        "correct": 1493,
+        "wrong": 1000,
+        "ties": 0
+      },
+      "tag_only_h16_masked": {
+        "correct": 1478,
+        "wrong": 1015,
+        "ties": 0
+      },
+      "stca_h16_masked": {
+        "correct": 1490,
+        "wrong": 1003,
+        "ties": 0
+      }
+    },
+    "effects": {
+      "length_in_tag_only": {
+        "corrected": 116,
+        "new_errors": 114,
+        "net_correct": 2,
+        "accuracy_change": 0.0008022462896109105,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.010501979244151563,
+          0.012400496794871792
+        ]
+      },
+      "length_in_stca": {
+        "corrected": 136,
+        "new_errors": 143,
+        "net_correct": -7,
+        "accuracy_change": -0.002807862013638187,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.015463855268510985,
+          0.01083923821216403
+        ]
+      },
+      "stca_at_2": {
+        "corrected": 84,
+        "new_errors": 75,
+        "net_correct": 9,
+        "accuracy_change": 0.0036101083032490976,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.006188781031578776,
+          0.013724804411940612
+        ]
+      },
+      "stca_at_16": {
+        "corrected": 113,
+        "new_errors": 113,
+        "net_correct": 0,
+        "accuracy_change": 0.0,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.01082196897808458,
+          0.011770679529313386
+        ]
+      },
+      "show_older_to_frozen_tag_only": {
+        "corrected": 61,
+        "new_errors": 46,
+        "net_correct": 15,
+        "accuracy_change": 0.006016847172081829,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.0020041287879092855,
+          0.014694786242317048
+        ]
+      },
+      "show_older_to_frozen_stca": {
+        "corrected": 81,
+        "new_errors": 78,
+        "net_correct": 3,
+        "accuracy_change": 0.0012033694344163659,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.00847184337100197,
+          0.011207541268934742
+        ]
+      },
+      "extra_length_gain_for_stca": {
+        "net_correct": -9,
+        "accuracy_change": -0.0036101083032490976,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.01840408393866021,
+          0.011824822695035436
+        ]
+      }
+    }
+  },
+  "mixed_history": {
+    "pairs": 551,
+    "users": 515,
+    "counts": {
+      "tag_only_h2": {
+        "correct": 323,
+        "wrong": 228,
+        "ties": 0
+      },
+      "stca_h2": {
+        "correct": 321,
+        "wrong": 230,
+        "ties": 0
+      },
+      "tag_only_h16": {
+        "correct": 333,
+        "wrong": 218,
+        "ties": 0
+      },
+      "stca_h16": {
+        "correct": 330,
+        "wrong": 221,
+        "ties": 0
+      },
+      "tag_only_h16_masked": {
+        "correct": 327,
+        "wrong": 224,
+        "ties": 0
+      },
+      "stca_h16_masked": {
+        "correct": 326,
+        "wrong": 225,
+        "ties": 0
+      }
+    },
+    "effects": {
+      "length_in_tag_only": {
+        "corrected": 32,
+        "new_errors": 22,
+        "net_correct": 10,
+        "accuracy_change": 0.018148820326678767,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.005505604639725958,
+          0.045047077763684246
+        ]
+      },
+      "length_in_stca": {
+        "corrected": 34,
+        "new_errors": 25,
+        "net_correct": 9,
+        "accuracy_change": 0.016333938294010888,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.010772477170866539,
+          0.0446934869729465
+        ]
+      },
+      "stca_at_2": {
+        "corrected": 19,
+        "new_errors": 21,
+        "net_correct": -2,
+        "accuracy_change": -0.003629764065335753,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.026836040248841384,
+          0.01957734623076085
+        ]
+      },
+      "stca_at_16": {
+        "corrected": 24,
+        "new_errors": 27,
+        "net_correct": -3,
+        "accuracy_change": -0.0054446460980036296,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.031192660550458717,
+          0.020148371848739487
+        ]
+      },
+      "show_older_to_frozen_tag_only": {
+        "corrected": 16,
+        "new_errors": 10,
+        "net_correct": 6,
+        "accuracy_change": 0.010889292196007259,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.005505861365953109,
+          0.030687307825383033
+        ]
+      },
+      "show_older_to_frozen_stca": {
+        "corrected": 21,
+        "new_errors": 17,
+        "net_correct": 4,
+        "accuracy_change": 0.007259528130671506,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.014545454545454545,
+          0.02909356337093562
+        ]
+      },
+      "extra_length_gain_for_stca": {
+        "net_correct": -1,
+        "accuracy_change": -0.0018148820326678765,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.03460995772007499,
+          0.032490974729241874
+        ]
+      }
+    }
+  },
+  "mixed_with_full_16": {
+    "pairs": 492,
+    "users": 460,
+    "counts": {
+      "tag_only_h2": {
+        "correct": 288,
+        "wrong": 204,
+        "ties": 0
+      },
+      "stca_h2": {
+        "correct": 283,
+        "wrong": 209,
+        "ties": 0
+      },
+      "tag_only_h16": {
+        "correct": 295,
+        "wrong": 197,
+        "ties": 0
+      },
+      "stca_h16": {
+        "correct": 291,
+        "wrong": 201,
+        "ties": 0
+      },
+      "tag_only_h16_masked": {
+        "correct": 292,
+        "wrong": 200,
+        "ties": 0
+      },
+      "stca_h16_masked": {
+        "correct": 288,
+        "wrong": 204,
+        "ties": 0
+      }
+    },
+    "effects": {
+      "length_in_tag_only": {
+        "corrected": 27,
+        "new_errors": 20,
+        "net_correct": 7,
+        "accuracy_change": 0.014227642276422764,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.012246152559384408,
+          0.04251012145748988
+        ]
+      },
+      "length_in_stca": {
+        "corrected": 31,
+        "new_errors": 23,
+        "net_correct": 8,
+        "accuracy_change": 0.016260162601626018,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.012424301242236023,
+          0.045081967213114756
+        ]
+      },
+      "stca_at_2": {
+        "corrected": 14,
+        "new_errors": 19,
+        "net_correct": -5,
+        "accuracy_change": -0.01016260162601626,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.03272319572693718,
+          0.012270567233229404
+        ]
+      },
+      "stca_at_16": {
+        "corrected": 21,
+        "new_errors": 25,
+        "net_correct": -4,
+        "accuracy_change": -0.008130081300813009,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.03621730382293763,
+          0.018368285964692622
+        ]
+      },
+      "show_older_to_frozen_tag_only": {
+        "corrected": 12,
+        "new_errors": 9,
+        "net_correct": 3,
+        "accuracy_change": 0.006097560975609756,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.012425608773616778,
+          0.026
+        ]
+      },
+      "show_older_to_frozen_stca": {
+        "corrected": 18,
+        "new_errors": 15,
+        "net_correct": 3,
+        "accuracy_change": 0.006097560975609756,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.01642794973846765,
+          0.02910754504504504
+        ]
+      },
+      "extra_length_gain_for_stca": {
+        "net_correct": 1,
+        "accuracy_change": 0.0020325203252032522,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.03272151262194509,
+          0.03543124999999992
+        ]
+      }
+    }
+  },
+  "mixed_examples": {
+    "corrected": {
+      "user_id": 3987,
+      "date": 20220426,
+      "observed_history_count_capped_at_16": 16,
+      "candidates": [
+        {
+          "video_id": 112,
+          "time_ms": 1650974583898,
+          "long_view": 1,
+          "play_time_ms": 8060,
+          "scores": {
+            "tag_only_h2": 0.562390923500061,
+            "stca_h2": 0.5856596231460571,
+            "tag_only_h16": 0.5900305509567261,
+            "stca_h16": 0.6534956693649292
+          }
+        },
+        {
+          "video_id": 3685,
+          "time_ms": 1650975101194,
+          "long_view": 0,
+          "play_time_ms": 6611,
+          "scores": {
+            "tag_only_h2": 0.582065224647522,
+            "stca_h2": 0.6153950691223145,
+            "tag_only_h16": 0.6189245581626892,
+            "stca_h16": 0.6330285668373108
+          }
+        }
+      ]
+    },
+    "new_error": {
+      "user_id": 2766,
+      "date": 20220426,
+      "observed_history_count_capped_at_16": 16,
+      "candidates": [
+        {
+          "video_id": 1707,
+          "time_ms": 1650945549859,
+          "long_view": 0,
+          "play_time_ms": 13069,
+          "scores": {
+            "tag_only_h2": 0.5603318810462952,
+            "stca_h2": 0.5227101445198059,
+            "tag_only_h16": 0.5885188579559326,
+            "stca_h16": 0.6588113903999329
+          }
+        },
+        {
+          "video_id": 2747,
+          "time_ms": 1650945696320,
+          "long_view": 1,
+          "play_time_ms": 30833,
+          "scores": {
+            "tag_only_h2": 0.5421602725982666,
+            "stca_h2": 0.5281740427017212,
+            "tag_only_h16": 0.5263314843177795,
+            "stca_h16": 0.6095972657203674
+          }
+        }
+      ]
+    }
+  },
+  "example_rule": "In each direction, choose the mixed-history STCA length flip closest to its median signed-margin change."
+}

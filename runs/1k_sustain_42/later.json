@@ -1,0 +1,112 @@
+{
+  "seed": 42,
+  "sample_rows": 100000,
+  "duration_eligible_with_valid_play": 36241,
+  "logged_long_and_play_at_least_18s": 10078,
+  "near_18_to_under_30": 1760,
+  "middle_30_to_under_60": 2694,
+  "sustained_among_long": 5624,
+  "all_60s_positives": 5624,
+  "60s_without_long_label": 0,
+  "max_abs_change_to_frozen_long_probability": 0.0,
+  "primary_user_duration_matched": {
+    "rows_before_matching": 7384,
+    "users_before_matching": 932,
+    "eligible_rows": 4052,
+    "eligible_groups": 903,
+    "eligible_users": 527,
+    "near_threshold_rows": 1414,
+    "sustained_rows": 2638,
+    "number_of_possible_pairs": 4712,
+    "auc_by_score": {
+      "long": 0.5709497186398019,
+      "scalar_conditional": 0.5708508972643163,
+      "conditional": 0.5686426005798618,
+      "scalar_sustained": 0.5718615822410514,
+      "sustained": 0.5669425484109054
+    },
+    "changes": {
+      "sustained_minus_long": {
+        "estimate": -0.004007170228896484,
+        "user_bootstrap_95pct": [
+          -0.010357082721274868,
+          0.002818304717031837
+        ]
+      },
+      "sustained_minus_scalar_sustained": {
+        "estimate": -0.0049190338301459005,
+        "user_bootstrap_95pct": [
+          -0.01074245264749458,
+          0.0009603736991758962
+        ]
+      },
+      "conditional_minus_long": {
+        "estimate": -0.002307118059940069,
+        "user_bootstrap_95pct": [
+          -0.018556614522496268,
+          0.0133151393529434
+        ]
+      },
+      "conditional_minus_scalar_conditional": {
+        "estimate": -0.0022082966844544608,
+        "user_bootstrap_95pct": [
+          -0.016420022934855796,
+          0.011958060877690345
+        ]
+      }
+    }
+  },
+  "all_eligible_60s": {
+    "long": {
+      "gauc": 0.6862826328743258,
+      "gauc_users": 884,
+      "gauc_exposures": 34413,
+      "auc": 0.776922537804865
+    },
+    "sustained": {
+      "gauc": 0.685532159153573,
+      "gauc_users": 884,
+      "gauc_exposures": 34413,
+      "auc": 0.777592477956096,
+      "log_loss": 0.3634024730895567
+    },
+    "scalar_sustained": {
+      "gauc": 0.684629172519603,
+      "gauc_users": 884,
+      "gauc_exposures": 34413,
+      "auc": 0.7768911887152011,
+      "log_loss": 0.3639180370377988
+    }
+  },
+  "all_conditional_on_long": {
+    "conditional": {
+      "gauc": 0.5455940701718941,
+      "gauc_users": 796,
+      "gauc_exposures": 9644,
+      "auc": 0.5868921425975404,
+      "log_loss": 0.6754981001678914
+    },
+    "scalar_conditional": {
+      "gauc": 0.5399631115492916,
+      "gauc_users": 796,
+      "gauc_exposures": 9644,
+      "auc": 0.5813061173455732,
+      "log_loss": 0.6773582308982794
+    }
+  },
+  "exploratory_same_video": {
+    "pairs": 137,
+    "videos": 110,
+    "rows": 247,
+    "pair_accuracy_half_credit_for_ties": {
+      "long": 0.5547445255474452,
+      "scalar_conditional": 0.5547445255474452,
+      "conditional": 0.5328467153284672,
+      "scalar_sustained": 0.5547445255474452,
+      "sustained": 0.5401459854014599
+    }
+  },
+  "primary_definition": "Among exposures with static duration >=60s and recorded long=1, compare [18s,30s) against >=60s. Compute AUC inside each user and static duration band [60,120), [120,180), [180,300), [300,+inf), then average with eligible cell size weights. Endpoints are independently scored at their own pre-exposure times.",
+  "interval_definition": "2000 paired bootstrap resamples of whole eligible users; conditional on fitted models. Ties receive half credit.",
+  "window": "2022-04-30 to 2022-05-08"
+}

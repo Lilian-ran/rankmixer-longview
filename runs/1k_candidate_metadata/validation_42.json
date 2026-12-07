@@ -1,0 +1,249 @@
+{
+  "cohorts": {
+    "all": {
+      "C": {
+        "auc": 0.8094911022134655,
+        "log_loss": 0.45349674666947076,
+        "gauc": 0.7273301563008078,
+        "gauc_users": 960,
+        "gauc_exposures": 99921
+      },
+      "with_fields": {
+        "auc": 0.8105453060783525,
+        "log_loss": 0.4522863008377842,
+        "gauc": 0.7290715254371514,
+        "gauc_users": 960,
+        "gauc_exposures": 99921
+      }
+    },
+    "rare": {
+      "C": {
+        "auc": 0.8125209790260992,
+        "log_loss": 0.44585370848119976,
+        "gauc": 0.7313262661933589,
+        "gauc_users": 951,
+        "gauc_exposures": 92377
+      },
+      "with_fields": {
+        "auc": 0.8135406913053735,
+        "log_loss": 0.44462401838298804,
+        "gauc": 0.73287244911864,
+        "gauc_users": 951,
+        "gauc_exposures": 92377
+      },
+      "delta": {
+        "delta": 0.0015461829252811287,
+        "user_bootstrap_95pct": [
+          0.0005366610976211599,
+          0.0025636957629734313
+        ]
+      }
+    },
+    "unseen": {
+      "C": {
+        "auc": 0.813587334048987,
+        "log_loss": 0.44198021713118496,
+        "gauc": 0.7326782085001154,
+        "gauc_users": 938,
+        "gauc_exposures": 75068
+      },
+      "with_fields": {
+        "auc": 0.814742918627642,
+        "log_loss": 0.4406616947885148,
+        "gauc": 0.7345621197359171,
+        "gauc_users": 938,
+        "gauc_exposures": 75068
+      },
+      "delta": {
+        "delta": 0.0018839112358016114,
+        "user_bootstrap_95pct": [
+          0.0007749890508848685,
+          0.0029588721714170624
+        ]
+      }
+    },
+    "one_to_nine": {
+      "C": {
+        "auc": 0.8073238261548795,
+        "log_loss": 0.4627262411310815,
+        "gauc": 0.7185202455059898,
+        "gauc_users": 841,
+        "gauc_exposures": 16679
+      },
+      "with_fields": {
+        "auc": 0.8078223649373055,
+        "log_loss": 0.4618834952156635,
+        "gauc": 0.7182415170147964,
+        "gauc_users": 841,
+        "gauc_exposures": 16679
+      }
+    },
+    "frequent": {
+      "C": {
+        "auc": 0.761847038879929,
+        "log_loss": 0.5476387422842508,
+        "gauc": 0.661680957930256,
+        "gauc_users": 675,
+        "gauc_exposures": 6743
+      },
+      "with_fields": {
+        "auc": 0.7633531887651344,
+        "log_loss": 0.5466653348671558,
+        "gauc": 0.6666809274035626,
+        "gauc_users": 675,
+        "gauc_exposures": 6743
+      }
+    }
+  },
+  "pairs": {
+    "all": {
+      "pairs": 1100,
+      "users": 460,
+      "old_correct": 652,
+      "new_correct": 654,
+      "old_ties": 0,
+      "new_ties": 0,
+      "corrected": 45,
+      "new_errors": 43,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.01467854547691456,
+        0.018781557268137114
+      ]
+    },
+    "any_known_difference": {
+      "pairs": 780,
+      "users": 374,
+      "old_correct": 460,
+      "new_correct": 465,
+      "old_ties": 0,
+      "new_ties": 0,
+      "corrected": 37,
+      "new_errors": 32,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.013875355470056876,
+        0.028205128205128206
+      ]
+    },
+    "no_known_difference": {
+      "pairs": 320,
+      "users": 224,
+      "old_correct": 192,
+      "new_correct": 189,
+      "old_ties": 0,
+      "new_ties": 0,
+      "corrected": 8,
+      "new_errors": 11,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.03525735294117647,
+        0.016454244411195175
+      ]
+    },
+    "upload_type": {
+      "pairs": 545,
+      "users": 313,
+      "old_correct": 319,
+      "new_correct": 324,
+      "old_ties": 0,
+      "new_ties": 0,
+      "corrected": 25,
+      "new_errors": 20,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.016073592587843036,
+        0.035056970486525556
+      ]
+    },
+    "music_type": {
+      "pairs": 282,
+      "users": 182,
+      "old_correct": 175,
+      "new_correct": 178,
+      "old_ties": 0,
+      "new_ties": 0,
+      "corrected": 19,
+      "new_errors": 16,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.032145737327188936,
+        0.053384055987336185
+      ]
+    },
+    "orientation": {
+      "pairs": 204,
+      "users": 153,
+      "old_correct": 121,
+      "new_correct": 117,
+      "old_ties": 0,
+      "new_ties": 0,
+      "corrected": 5,
+      "new_errors": 9,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.05607595842075148,
+        0.015306122448979591
+      ]
+    },
+    "corrected_example": [
+      {
+        "user_id": 563,
+        "video_id": 1188771,
+        "timestamp_ms": 1650848125044,
+        "long_view": 1,
+        "play_ms": 7515,
+        "C": 0.0918094103342865,
+        "with_fields": 0.1114075667685991,
+        "fields": {
+          "upload_type": "ShortImport",
+          "music_type": "9.0",
+          "orientation": "portrait"
+        }
+      },
+      {
+        "user_id": 563,
+        "video_id": 1609102,
+        "timestamp_ms": 1650934082296,
+        "long_view": 0,
+        "play_ms": 1505,
+        "C": 0.11512780743721752,
+        "with_fields": 0.094262182715469,
+        "fields": {
+          "upload_type": "ShortImport",
+          "music_type": "4.0",
+          "orientation": "portrait"
+        }
+      }
+    ],
+    "new_error_example": [
+      {
+        "user_id": 53,
+        "video_id": 3499928,
+        "timestamp_ms": 1651158997459,
+        "long_view": 1,
+        "play_ms": 16457,
+        "C": 0.17020690610269124,
+        "with_fields": 0.16695993115965244,
+        "fields": {
+          "upload_type": "ShortImport",
+          "music_type": "4.0",
+          "orientation": "portrait"
+        }
+      },
+      {
+        "user_id": 53,
+        "video_id": 3470397,
+        "timestamp_ms": 1651065685391,
+        "long_view": 0,
+        "play_ms": 10740,
+        "C": 0.1586604906569678,
+        "with_fields": 0.1819593237963418,
+        "fields": {
+          "upload_type": "ShortImport",
+          "music_type": "9.0",
+          "orientation": "portrait"
+        }
+      }
+    ]
+  },
+  "swap_check": {
+    "pairs": 780,
+    "correct_actual": 465,
+    "correct_swapped": 461
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "config": {
+    "seed": 42,
+    "epochs": 3,
+    "batch_size": 2048,
+    "learning_rate": 0.002,
+    "optimizer": "AdamW",
+    "weight_decay": 0.01,
+    "width": 16,
+    "model": "RankMixer",
+    "num_users": 27285,
+    "num_videos": 7583,
+    "use_history_feedback": true,
+    "history_method": "stca",
+    "torch_version": "2.12.1+cpu",
+    "device": "cpu",
+    "threads": 4,
+    "parameters": 567985
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_log_loss": 0.5723105315900054,
+      "validation": {
+        "auc": 0.7228000680746368,
+        "log_loss": 0.5465785264968872
+      }
+    },
+    {
+      "epoch": 2,
+      "train_log_loss": 0.5386437861294385,
+      "validation": {
+        "auc": 0.7436195611716967,
+        "log_loss": 0.5359928607940674
+      }
+    },
+    {
+      "epoch": 3,
+      "train_log_loss": 0.5191472021112774,
+      "validation": {
+        "auc": 0.753111631943851,
+        "log_loss": 0.5304216146469116
+      }
+    }
+  ],
+  "splits": {
+    "training": {
+      "exposures": 1141112,
+      "users": 26210,
+      "first_date": 20220409,
+      "last_date": 20220421,
+      "long_view_rate": 0.33661989357749283
+    },
+    "validation": {
+      "exposures": 140560,
+      "users": 23063,
+      "first_date": 20220422,
+      "last_date": 20220429,
+      "long_view_rate": 0.3118454752418896
+    }
+  },
+  "validation": {
+    "rankmixer": {
+      "auc": 0.753111631943851,
+      "log_loss": 0.5304216146469116
+    },
+    "training_rate": {
+      "auc": 0.5,
+      "log_loss": 0.6219611638416261
+    },
+    "training_rate_by_tab": {
+      "auc": 0.6119634216409457,
+      "log_loss": 0.5806320002009477
+    }
+  },
+  "pairs": {
+    "definition": "Adjacent in the same user, date and tab. Distinct videos, opposite observed labels, unique timestamps, and a gap in (0, 600] seconds. Wrong means the non-long exposure scored higher. Ties are included in the denominator and counted separately.",
+    "example_rule": "Wrong pair with score gap nearest the median wrong gap. Ties are resolved by user, date, tab and time order.",
+    "overall": {
+      "pairs": 2493,
+      "users": 1997,
+      "wrong": 1228,
+      "wrong_users": 1069,
+      "correct": 1265,
+      "ties": 0,
+      "wrong_rate": 0.4925792218210991
+    },
+    "by_duration": {
+      "both_over_18s": {
+        "pairs": 1660,
+        "users": 1413,
+        "wrong": 873,
+        "wrong_users": 783,
+        "correct": 787,
+        "ties": 0,
+        "wrong_rate": 0.5259036144578313
+      },
+      "at_least_one_at_most_18s": {
+        "pairs": 767,
+        "users": 680,
+        "wrong": 336,
+        "wrong_users": 311,
+        "correct": 431,
+        "ties": 0,
+        "wrong_rate": 0.4380704041720991
+      },
+      "unknown": {
+        "pairs": 66,
+        "users": 60,
+        "wrong": 19,
+        "wrong_users": 16,
+        "correct": 47,
+        "ties": 0,
+        "wrong_rate": 0.2878787878787879
+      }
+    },
+    "example": {
+      "user_id": 8881,
+      "date": 20220429,
+      "tab": 1,
+      "gap_seconds": 269.54,
+      "wrong_margin": 0.0728256106376648,
+      "long_view": {
+        "video_id": 1080,
+        "time_ms": 1651236510801,
+        "duration_ms": 16233,
+        "play_time_ms": 23106,
+        "score": 0.15701894462108612,
+        "long_view": 1
+      },
+      "no_long_view": {
+        "video_id": 934,
+        "time_ms": 1651236780341,
+        "duration_ms": 40040,
+        "play_time_ms": 2125,
+        "score": 0.22984455525875092,
+        "long_view": 0
+      }
+    }
+  }
+}

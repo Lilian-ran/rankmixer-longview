@@ -1,0 +1,52 @@
+{
+  "config": {
+    "history_method": "stca",
+    "use_history_feedback": true,
+    "split_watch_feedback": true,
+    "seed": 2026,
+    "epochs": 3,
+    "batch_size": 2048,
+    "optimizer": "AdamW",
+    "learning_rate": 0.002,
+    "weight_decay": 0.01,
+    "width": 16,
+    "history_length": 16,
+    "num_users": 1000,
+    "num_video_embeddings": 78327,
+    "manifest_sha256": "e6dd8cc7345fef88b50a25a6f554c94c33f34fa99150b5f8b960387853824487",
+    "device": "cpu",
+    "threads": 3,
+    "timing": "interest"
+  },
+  "training_rows": 5055984,
+  "pointwise_validation_rows": 100000,
+  "history": [
+    {
+      "epoch": 1,
+      "training_log_loss": 0.4538047136495013,
+      "validation": {
+        "auc": 0.8054370980269336,
+        "log_loss": 0.45503461360931396
+      },
+      "seconds": 238.3673232999863
+    },
+    {
+      "epoch": 2,
+      "training_log_loss": 0.439601577732028,
+      "validation": {
+        "auc": 0.8079593758828217,
+        "log_loss": 0.4527152478694916
+      },
+      "seconds": 241.09969980001915
+    },
+    {
+      "epoch": 3,
+      "training_log_loss": 0.4331735622546,
+      "validation": {
+        "auc": 0.8068564804341182,
+        "log_loss": 0.4537985920906067
+      },
+      "seconds": 258.5810646000318
+    }
+  ]
+}

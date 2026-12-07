@@ -1,0 +1,186 @@
+{
+  "cohorts": {
+    "overall": {
+      "rows": 100000,
+      "users": 994,
+      "base": {
+        "auc": 0.8091844974870025,
+        "log_loss": 0.44961306871130474,
+        "gauc": 0.7221312579196191,
+        "gauc_users": 980,
+        "gauc_exposures": 99894
+      },
+      "new": {
+        "auc": 0.8105174397808963,
+        "log_loss": 0.4482389179366482,
+        "gauc": 0.7247973912524659,
+        "gauc_users": 980,
+        "gauc_exposures": 99894
+      }
+    },
+    "cold": {
+      "rows": 95882,
+      "users": 994,
+      "base": {
+        "auc": 0.8103967368186309,
+        "log_loss": 0.4458333903979525,
+        "gauc": 0.7241718211711102,
+        "gauc_users": 976,
+        "gauc_exposures": 95725
+      },
+      "new": {
+        "auc": 0.8117777306762537,
+        "log_loss": 0.44440022173787386,
+        "gauc": 0.7269206563375171,
+        "gauc_users": 976,
+        "gauc_exposures": 95725
+      },
+      "gauc_delta": {
+        "delta": 0.0027488351664069132,
+        "user_bootstrap_95pct": [
+          0.0019477545056068894,
+          0.003579359831060769
+        ]
+      }
+    },
+    "cold_supported": {
+      "rows": 41270,
+      "users": 974,
+      "base": {
+        "auc": 0.8109265722128084,
+        "log_loss": 0.4434037990871183,
+        "gauc": 0.7208676354398222,
+        "gauc_users": 887,
+        "gauc_exposures": 40967
+      },
+      "new": {
+        "auc": 0.813975613349489,
+        "log_loss": 0.4400741388626052,
+        "gauc": 0.7261638714291341,
+        "gauc_users": 887,
+        "gauc_exposures": 40967
+      },
+      "gauc_delta": {
+        "delta": 0.005296235989311771,
+        "user_bootstrap_95pct": [
+          0.0034626444232030745,
+          0.007247768906515819
+        ]
+      }
+    },
+    "cold_unsupported": {
+      "rows": 54612,
+      "users": 993,
+      "base": {
+        "auc": 0.8100964797895597,
+        "log_loss": 0.4476694197211439,
+        "gauc": 0.7233630094372353,
+        "gauc_users": 967,
+        "gauc_exposures": 54444
+      },
+      "new": {
+        "auc": 0.8100964797895597,
+        "log_loss": 0.4476694197211439,
+        "gauc": 0.7233630094372353,
+        "gauc_users": 967,
+        "gauc_exposures": 54444
+      }
+    },
+    "warm": {
+      "rows": 4118,
+      "users": 846,
+      "base": {
+        "auc": 0.769485110544341,
+        "log_loss": 0.5376177107804745,
+        "gauc": 0.6755247663006139,
+        "gauc_users": 475,
+        "gauc_exposures": 3144
+      },
+      "new": {
+        "auc": 0.769485110544341,
+        "log_loss": 0.5376177107804745,
+        "gauc": 0.6755247663006139,
+        "gauc_users": 475,
+        "gauc_exposures": 3144
+      }
+    }
+  },
+  "checks": {
+    "warm_and_unsupported_exactly_equal": true,
+    "unchanged_rows_checked": 58730
+  },
+  "uncertainty": "Paired 95% percentile interval resampling eligible users with replacement, 2000 replicates conditional on the fitted weights.",
+  "examples": {
+    "eligible_pairs": 14991,
+    "eligible_users": 901,
+    "description": "Adjacent within sampled rare records of the same user, page and video duration bin. Different times, distinct videos, opposite labels, at least one personal history. Each score uses its own exposure-time history. Only strict reversals count; example is closest to median margin change per direction.",
+    "corrected_count": 708,
+    "corrected": {
+      "tab": 1,
+      "long": {
+        "user_id": 365,
+        "video_id": 678705,
+        "timestamp_ms": 1651482668332,
+        "long_view": 1,
+        "play_ms": 11104,
+        "duration_s": 5.840000152587891,
+        "prior_other_exposures": 0,
+        "prior_other_longs": 0,
+        "personal_signal": 0.0,
+        "base_score": 0.17052521495345044,
+        "new_score": 0.17052521495345044
+      },
+      "nonlong": {
+        "user_id": 365,
+        "video_id": 2749138,
+        "timestamp_ms": 1651480545515,
+        "long_view": 0,
+        "play_ms": 1641,
+        "duration_s": 7.252999782562256,
+        "prior_other_exposures": 11,
+        "prior_other_longs": 0,
+        "personal_signal": -0.2260474990498462,
+        "base_score": 0.20296961389109006,
+        "new_score": 0.15632708996528993
+      }
+    },
+    "new_error_count": 673,
+    "new_error": {
+      "tab": 1,
+      "long": {
+        "user_id": 708,
+        "video_id": 686984,
+        "timestamp_ms": 1651458142096,
+        "long_view": 1,
+        "play_ms": 34168,
+        "duration_s": 155.86599731445312,
+        "prior_other_exposures": 0,
+        "prior_other_longs": 0,
+        "personal_signal": 0.0,
+        "base_score": 0.5386101944580172,
+        "new_score": 0.5386101944580172
+      },
+      "nonlong": {
+        "user_id": 708,
+        "video_id": 3977065,
+        "timestamp_ms": 1651495811543,
+        "long_view": 0,
+        "play_ms": 1628,
+        "duration_s": 156.76600646972656,
+        "prior_other_exposures": 1,
+        "prior_other_longs": 1,
+        "personal_signal": 0.12845583973661925,
+        "base_score": 0.5293025619375364,
+        "new_score": 0.5739637293265857
+      }
+    }
+  },
+  "seed": 42,
+  "coefficient": 1.4066858056005682,
+  "window": "later",
+  "reproduced_archived_baseline": true,
+  "dates": "2022-04-30 to 2022-05-08",
+  "window_rows": 100000,
+  "target": "long_view",
+  "window_cohort_sha256": "fcc476ab315c86ddb1f91eec1a25b26b3537385af6b015db15731b9d688e1a47"
+}

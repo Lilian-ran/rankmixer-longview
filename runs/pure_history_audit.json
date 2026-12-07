@@ -1,0 +1,18 @@
+{
+  "version": "pure",
+  "training_rows": 1141112,
+  "validation_rows": 140560,
+  "pairs": 2493,
+  "pair_users": 1997,
+  "validation_rows_with_shared_scene_timestamp": 8642,
+  "mixed_pairs": 551,
+  "mixed_users": 515,
+  "mixed_with_16": 492,
+  "mixed_with_recent_2": 24,
+  "mixed_with_unambiguous_recent_2": 20,
+  "mixed_with_recent_8": 0,
+  "exclusive_pairs": 20,
+  "exclusive_users": 20,
+  "exclusive_with_unambiguous_recent_2": 1,
+  "long_match_actual_long": 12
+}

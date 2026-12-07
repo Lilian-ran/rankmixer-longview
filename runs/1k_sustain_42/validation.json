@@ -1,0 +1,144 @@
+{
+  "seed": 42,
+  "sample_rows": 100000,
+  "duration_eligible_with_valid_play": 36522,
+  "logged_long_and_play_at_least_18s": 10139,
+  "near_18_to_under_30": 1869,
+  "middle_30_to_under_60": 2619,
+  "sustained_among_long": 5651,
+  "all_60s_positives": 5651,
+  "60s_without_long_label": 0,
+  "max_abs_change_to_frozen_long_probability": 0.0,
+  "primary_user_duration_matched": {
+    "rows_before_matching": 7520,
+    "users_before_matching": 899,
+    "eligible_rows": 4374,
+    "eligible_groups": 906,
+    "eligible_users": 539,
+    "near_threshold_rows": 1514,
+    "sustained_rows": 2860,
+    "number_of_possible_pairs": 5354,
+    "auc_by_score": {
+      "long": 0.5779753709401494,
+      "scalar_conditional": 0.5852150219696416,
+      "conditional": 0.5834326306861206,
+      "scalar_sustained": 0.5799394750465919,
+      "sustained": 0.586220463342629
+    },
+    "changes": {
+      "sustained_minus_long": {
+        "estimate": 0.008245092402479639,
+        "user_bootstrap_95pct": [
+          0.0019986610134626994,
+          0.01482913618249601
+        ]
+      },
+      "sustained_minus_scalar_sustained": {
+        "estimate": 0.0062809882960371145,
+        "user_bootstrap_95pct": [
+          0.0001596166985224164,
+          0.012766793999742027
+        ]
+      },
+      "conditional_minus_long": {
+        "estimate": 0.005457259745971118,
+        "user_bootstrap_95pct": [
+          -0.010161777172632233,
+          0.020730821727634546
+        ]
+      },
+      "conditional_minus_scalar_conditional": {
+        "estimate": -0.0017823912835209523,
+        "user_bootstrap_95pct": [
+          -0.014882919418996837,
+          0.010536622121144647
+        ]
+      }
+    }
+  },
+  "all_eligible_60s": {
+    "long": {
+      "gauc": 0.6918831928294477,
+      "gauc_users": 862,
+      "gauc_exposures": 35254,
+      "auc": 0.7855244451424268
+    },
+    "sustained": {
+      "gauc": 0.6919272838003726,
+      "gauc_users": 862,
+      "gauc_exposures": 35254,
+      "auc": 0.7863115326133138,
+      "log_loss": 0.35900507488260686
+    },
+    "scalar_sustained": {
+      "gauc": 0.6917429295940961,
+      "gauc_users": 862,
+      "gauc_exposures": 35254,
+      "auc": 0.7857477042355387,
+      "log_loss": 0.3595401945829096
+    }
+  },
+  "all_conditional_on_long": {
+    "conditional": {
+      "gauc": 0.5611572403295969,
+      "gauc_users": 775,
+      "gauc_exposures": 9758,
+      "auc": 0.6107867504718141,
+      "log_loss": 0.6692990696339811
+    },
+    "scalar_conditional": {
+      "gauc": 0.5570027730069231,
+      "gauc_users": 775,
+      "gauc_exposures": 9758,
+      "auc": 0.6065591927477383,
+      "log_loss": 0.6721060892805368
+    }
+  },
+  "exploratory_same_video": {
+    "pairs": 165,
+    "videos": 134,
+    "rows": 299,
+    "pair_accuracy_half_credit_for_ties": {
+      "long": 0.6424242424242425,
+      "scalar_conditional": 0.6424242424242425,
+      "conditional": 0.6666666666666666,
+      "scalar_sustained": 0.6424242424242425,
+      "sustained": 0.6606060606060606
+    }
+  },
+  "primary_definition": "Among exposures with static duration >=60s and recorded long=1, compare [18s,30s) against >=60s. Compute AUC inside each user and static duration band [60,120), [120,180), [180,300), [300,+inf), then average with eligible cell size weights. Endpoints are independently scored at their own pre-exposure times.",
+  "interval_definition": "2000 paired bootstrap resamples of whole eligible users; conditional on fitted models. Ties receive half credit.",
+  "window": "2022-04-22 to 2022-04-29",
+  "preselected_same_video_example_full_validation": [
+    {
+      "user": 528,
+      "video": 780903,
+      "tab": 1,
+      "catalog_seconds": 179.72000122070312,
+      "play_ms": 18080.0,
+      "long_label": 1,
+      "scores": {
+        "long": 0.46379783426374954,
+        "scalar_conditional": 0.5848257191837816,
+        "conditional": 0.5733544006753264,
+        "scalar_sustained": 0.27124090197917766,
+        "sustained": 0.2659205292988065
+      }
+    },
+    {
+      "user": 433,
+      "video": 780903,
+      "tab": 1,
+      "catalog_seconds": 179.72000122070312,
+      "play_ms": 119169.0,
+      "long_label": 1,
+      "scores": {
+        "long": 0.43390094546182095,
+        "scalar_conditional": 0.5752933057708508,
+        "conditional": 0.6027144850641155,
+        "scalar_sustained": 0.24962030929182863,
+        "sustained": 0.2615183849128543
+      }
+    }
+  ]
+}

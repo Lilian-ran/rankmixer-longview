@@ -1,0 +1,346 @@
+{
+  "seed": 2026,
+  "pointwise_validation": {
+    "history_feedback": {
+      "auc": 0.752220252358425,
+      "log_loss": 0.5302145481109619,
+      "model_parameters": 563393
+    },
+    "tag_only": {
+      "auc": 0.7524828473904019,
+      "log_loss": 0.5300819873809814,
+      "model_parameters": 564145
+    },
+    "overlap": {
+      "auc": 0.7526172893097188,
+      "log_loss": 0.530022382736206,
+      "model_parameters": 564241
+    },
+    "stca": {
+      "auc": 0.7522145089739893,
+      "log_loss": 0.5300424695014954,
+      "model_parameters": 567985
+    }
+  },
+  "pair_definition": "Two distinct adjacent videos with opposite observed outcomes. Both scored with the earlier exposure's user, context and completed feedback.",
+  "mixed_definition": "One previously long-viewed video and one completed non-long video with a positive play time below five seconds.",
+  "tag_groups_definition": "Within mixed history, require observed tags for all four videos and exclude either candidate repeating a history video. Different means the candidates' two slot-match vectors differ. Opposite means each candidate matches just one distinct slot.",
+  "overall": {
+    "pairs": 2493,
+    "users": 1997,
+    "methods": {
+      "history_feedback": {
+        "correct": 1488,
+        "wrong": 1005,
+        "ties": 0
+      },
+      "tag_only": {
+        "correct": 1475,
+        "wrong": 1018,
+        "ties": 0
+      },
+      "overlap": {
+        "correct": 1478,
+        "wrong": 1015,
+        "ties": 0
+      },
+      "stca": {
+        "correct": 1486,
+        "wrong": 1007,
+        "ties": 0
+      }
+    },
+    "overlap_wrong_stca_correct": 99,
+    "overlap_correct_stca_wrong": 91,
+    "accuracy_change_stca_minus_overlap": 0.003208985158443642,
+    "accuracy_change_95pct_user_bootstrap": [
+      -0.007163540953945956,
+      0.013933537513359547
+    ]
+  },
+  "mixed_history": {
+    "pairs": 551,
+    "users": 515,
+    "methods": {
+      "history_feedback": {
+        "correct": 324,
+        "wrong": 227,
+        "ties": 0
+      },
+      "tag_only": {
+        "correct": 309,
+        "wrong": 242,
+        "ties": 0
+      },
+      "overlap": {
+        "correct": 312,
+        "wrong": 239,
+        "ties": 0
+      },
+      "stca": {
+        "correct": 311,
+        "wrong": 240,
+        "ties": 0
+      }
+    },
+    "overlap_wrong_stca_correct": 19,
+    "overlap_correct_stca_wrong": 20,
+    "accuracy_change_stca_minus_overlap": -0.0018148820326678765,
+    "accuracy_change_95pct_user_bootstrap": [
+      -0.023768176710329908,
+      0.01996460980036297
+    ]
+  },
+  "different_tag_matches": {
+    "pairs": 185,
+    "users": 179,
+    "methods": {
+      "history_feedback": {
+        "correct": 102,
+        "wrong": 83,
+        "ties": 0
+      },
+      "tag_only": {
+        "correct": 101,
+        "wrong": 84,
+        "ties": 0
+      },
+      "overlap": {
+        "correct": 101,
+        "wrong": 84,
+        "ties": 0
+      },
+      "stca": {
+        "correct": 103,
+        "wrong": 82,
+        "ties": 0
+      }
+    },
+    "overlap_wrong_stca_correct": 6,
+    "overlap_correct_stca_wrong": 4,
+    "accuracy_change_stca_minus_overlap": 0.010810810810810811,
+    "accuracy_change_95pct_user_bootstrap": [
+      -0.021505376344086023,
+      0.043962115232833436
+    ]
+  },
+  "opposite_exclusive_matches": {
+    "pairs": 9,
+    "users": 9,
+    "methods": {
+      "history_feedback": {
+        "correct": 3,
+        "wrong": 6,
+        "ties": 0
+      },
+      "tag_only": {
+        "correct": 4,
+        "wrong": 5,
+        "ties": 0
+      },
+      "overlap": {
+        "correct": 4,
+        "wrong": 5,
+        "ties": 0
+      },
+      "stca": {
+        "correct": 4,
+        "wrong": 5,
+        "ties": 0
+      }
+    },
+    "overlap_wrong_stca_correct": 0,
+    "overlap_correct_stca_wrong": 0,
+    "accuracy_change_stca_minus_overlap": 0.0,
+    "accuracy_change_95pct_user_bootstrap": [
+      0.0,
+      0.0
+    ]
+  },
+  "frozen_perturbation_definition": "With no retraining, zero only the explicit overlap contribution, or zero only the query projections in both STCA layers so attention is uniform over valid slots. Keys, values, final candidate path, embeddings and all other weights are retained.",
+  "frozen_perturbations": {
+    "overlap": {
+      "overall": {
+        "pairs": 2493,
+        "intact_correct": 1478,
+        "perturbed_correct": 1483,
+        "perturbed_ties": 0,
+        "order_reversed": 11,
+        "intact_correct_perturbed_wrong": 3,
+        "intact_wrong_perturbed_correct": 8,
+        "median_absolute_margin_change": 0.0
+      },
+      "mixed_history": {
+        "pairs": 551,
+        "intact_correct": 312,
+        "perturbed_correct": 313,
+        "perturbed_ties": 0,
+        "order_reversed": 5,
+        "intact_correct_perturbed_wrong": 2,
+        "intact_wrong_perturbed_correct": 3,
+        "median_absolute_margin_change": 0.0
+      }
+    },
+    "stca": {
+      "overall": {
+        "pairs": 2493,
+        "intact_correct": 1486,
+        "perturbed_correct": 1482,
+        "perturbed_ties": 0,
+        "order_reversed": 48,
+        "intact_correct_perturbed_wrong": 26,
+        "intact_wrong_perturbed_correct": 22,
+        "median_absolute_margin_change": 0.003237321972846985
+      },
+      "mixed_history": {
+        "pairs": 551,
+        "intact_correct": 311,
+        "perturbed_correct": 308,
+        "perturbed_ties": 0,
+        "order_reversed": 13,
+        "intact_correct_perturbed_wrong": 8,
+        "intact_wrong_perturbed_correct": 5,
+        "median_absolute_margin_change": 0.0028902292251586914
+      }
+    }
+  },
+  "example_selection": "For each winning method in different_tag_matches, choose its disagreement nearest to the median signed margin shift in that direction.",
+  "examples": {
+    "stca_correct_overlap_wrong": {
+      "user_id": 7418,
+      "date": 20220424,
+      "tab": 1,
+      "mixed_history": true,
+      "shared_history": [
+        {
+          "video_id": 6166,
+          "time_ms": 1650781038073,
+          "state": "completed_long_view",
+          "play_time_ms_if_available": 24005,
+          "encoded_tags": [
+            4
+          ]
+        },
+        {
+          "video_id": 382,
+          "time_ms": 1650781304007,
+          "state": "completed_no_long_view",
+          "play_time_ms_if_available": 2848,
+          "encoded_tags": [
+            36
+          ]
+        }
+      ],
+      "candidates_in_observed_order": [
+        {
+          "video_id": 2383,
+          "time_ms": 1650781561302,
+          "duration_ms": 218800,
+          "play_time_ms": 152249,
+          "long_view": 1,
+          "scores": {
+            "history_feedback": 0.33282026648521423,
+            "tag_only": 0.3381533920764923,
+            "overlap": 0.34075912833213806,
+            "stca": 0.4282688796520233
+          },
+          "encoded_tags": [
+            36
+          ],
+          "matches_history_in_order": [
+            false,
+            true
+          ]
+        },
+        {
+          "video_id": 2140,
+          "time_ms": 1650781872033,
+          "duration_ms": 166483,
+          "play_time_ms": 7360,
+          "long_view": 0,
+          "scores": {
+            "history_feedback": 0.40262019634246826,
+            "tag_only": 0.34092870354652405,
+            "overlap": 0.3443008065223694,
+            "stca": 0.3941734731197357
+          },
+          "encoded_tags": [
+            12
+          ],
+          "matches_history_in_order": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    "overlap_correct_stca_wrong": {
+      "user_id": 2208,
+      "date": 20220422,
+      "tab": 1,
+      "mixed_history": true,
+      "shared_history": [
+        {
+          "video_id": 2962,
+          "time_ms": 1650534931223,
+          "state": "completed_long_view",
+          "play_time_ms_if_available": 36800,
+          "encoded_tags": [
+            9
+          ]
+        },
+        {
+          "video_id": 3685,
+          "time_ms": 1650617251590,
+          "state": "completed_no_long_view",
+          "play_time_ms_if_available": 2659,
+          "encoded_tags": [
+            36
+          ]
+        }
+      ],
+      "candidates_in_observed_order": [
+        {
+          "video_id": 3143,
+          "time_ms": 1650617774399,
+          "duration_ms": 122266,
+          "play_time_ms": 868,
+          "long_view": 0,
+          "scores": {
+            "history_feedback": 0.22928088903427124,
+            "tag_only": 0.26953575015068054,
+            "overlap": 0.2572440803050995,
+            "stca": 0.2690902352333069
+          },
+          "encoded_tags": [
+            12
+          ],
+          "matches_history_in_order": [
+            false,
+            false
+          ]
+        },
+        {
+          "video_id": 3951,
+          "time_ms": 1650617876072,
+          "duration_ms": 14500,
+          "play_time_ms": 15158,
+          "long_view": 1,
+          "scores": {
+            "history_feedback": 0.20137615501880646,
+            "tag_only": 0.2645939886569977,
+            "overlap": 0.2774973511695862,
+            "stca": 0.24126332998275757
+          },
+          "encoded_tags": [
+            9
+          ],
+          "matches_history_in_order": [
+            true,
+            false
+          ]
+        }
+      ]
+    }
+  }
+}

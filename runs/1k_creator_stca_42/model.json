@@ -1,0 +1,36 @@
+{
+  "seed": 42,
+  "base_path": "..\\1k_stca_watch_split_42\\model.pt",
+  "base_sha256": "d8dbcf1f80660f525ca4ac1e0db1b4e264ce493fa5736c44f82971447993535f",
+  "evidence_path": "..\\1k_creator_evidence",
+  "evidence_sha256": "19c8caf343563c6c15a9e169ffd77651640589fb8f2a27e10bd714c90ac5c3d2",
+  "shadow_earlier_training_rows": 3304802,
+  "head_training_rows": 1751138,
+  "shadow_cutoff_ms": 1650124800000,
+  "head_train_end_ms": 1650556800000,
+  "columns": [
+    "intercept",
+    "base_logit",
+    "context_logit",
+    "tag_lift",
+    "author_low_support",
+    "author_high_support"
+  ],
+  "coefficients": [
+    0.07125553793598038,
+    -0.03724566521103445,
+    0.055663143593357355,
+    -0.010774473379252117,
+    0.6977152205591183,
+    0.4523770314418066
+  ],
+  "l2": 0.0001,
+  "context_only_coefficients": [
+    0.0899548951802225,
+    -0.020090669938115188,
+    0.04724459717992644,
+    0.007345152258115573
+  ],
+  "training_loss_before": 0.4477427599005902,
+  "penalized_training_loss_after": 0.4461984323343116
+}

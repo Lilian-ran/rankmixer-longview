@@ -1,0 +1,315 @@
+{
+  "cohorts": {
+    "all": {
+      "metrics": {
+        "average": {
+          "auc": 0.8131305225164537,
+          "log_loss": 0.4452930128083896,
+          "gauc": 0.7289390008761465,
+          "gauc_users": 980,
+          "gauc_exposures": 99894
+        },
+        "fixed": {
+          "auc": 0.8137155999626627,
+          "log_loss": 0.444526243286231,
+          "gauc": 0.7293601009689196,
+          "gauc_users": 980,
+          "gauc_exposures": 99894
+        },
+        "context": {
+          "auc": 0.8137367361640064,
+          "log_loss": 0.4445564326634293,
+          "gauc": 0.7296040550574066,
+          "gauc_users": 980,
+          "gauc_exposures": 99894
+        },
+        "dynamic": {
+          "auc": 0.8137178479538365,
+          "log_loss": 0.44471722515931394,
+          "gauc": 0.7298111749860684,
+          "gauc_users": 980,
+          "gauc_exposures": 99894
+        }
+      },
+      "ci": {
+        "fixed_to_context": {
+          "delta": 0.00024395408848677008,
+          "user_bootstrap_95pct": [
+            9.48814539820141e-06,
+            0.0004850187260949715
+          ]
+        },
+        "context_to_dynamic": {
+          "delta": 0.00020711992866214942,
+          "user_bootstrap_95pct": [
+            -0.00027613377554992644,
+            0.0006452050450702267
+          ]
+        }
+      }
+    },
+    "rare": {
+      "metrics": {
+        "average": {
+          "auc": 0.8143796824473234,
+          "log_loss": 0.44127624482338196,
+          "gauc": 0.7310693974100668,
+          "gauc_users": 976,
+          "gauc_exposures": 95725
+        },
+        "fixed": {
+          "auc": 0.8149515455963839,
+          "log_loss": 0.44058051749999305,
+          "gauc": 0.7314058346931435,
+          "gauc_users": 976,
+          "gauc_exposures": 95725
+        },
+        "context": {
+          "auc": 0.8149595107673683,
+          "log_loss": 0.4405908622382199,
+          "gauc": 0.7316883866782,
+          "gauc_users": 976,
+          "gauc_exposures": 95725
+        },
+        "dynamic": {
+          "auc": 0.8150416406950265,
+          "log_loss": 0.4406456435953783,
+          "gauc": 0.7319115231654518,
+          "gauc_users": 976,
+          "gauc_exposures": 95725
+        }
+      },
+      "ci": {
+        "fixed_to_context": {
+          "delta": 0.0002825519850566305,
+          "user_bootstrap_95pct": [
+            3.029478335338669e-05,
+            0.0005188757139788984
+          ]
+        },
+        "context_to_dynamic": {
+          "delta": 0.00022313648725184228,
+          "user_bootstrap_95pct": [
+            -0.0002665882002226152,
+            0.0006752323473110086
+          ]
+        }
+      }
+    },
+    "unseen": {
+      "metrics": {
+        "average": {
+          "auc": 0.8142470839477689,
+          "log_loss": 0.4400177753715135,
+          "gauc": 0.7326418785615312,
+          "gauc_users": 969,
+          "gauc_exposures": 85053
+        },
+        "fixed": {
+          "auc": 0.8147905836570009,
+          "log_loss": 0.43938601354922463,
+          "gauc": 0.7330046143345849,
+          "gauc_users": 969,
+          "gauc_exposures": 85053
+        },
+        "context": {
+          "auc": 0.8147721234091312,
+          "log_loss": 0.43937936261255633,
+          "gauc": 0.7331841816077729,
+          "gauc_users": 969,
+          "gauc_exposures": 85053
+        },
+        "dynamic": {
+          "auc": 0.8149381315285955,
+          "log_loss": 0.4393766584159666,
+          "gauc": 0.73358978877654,
+          "gauc_users": 969,
+          "gauc_exposures": 85053
+        }
+      },
+      "ci": {}
+    },
+    "frequent": {
+      "metrics": {
+        "average": {
+          "auc": 0.7710247649987465,
+          "log_loss": 0.5388179637405165,
+          "gauc": 0.6712443096451852,
+          "gauc_users": 475,
+          "gauc_exposures": 3144
+        },
+        "fixed": {
+          "auc": 0.7718247637556277,
+          "log_loss": 0.5363970737466656,
+          "gauc": 0.6734516185171495,
+          "gauc_users": 475,
+          "gauc_exposures": 3144
+        },
+        "context": {
+          "auc": 0.7719933617455047,
+          "log_loss": 0.5368893184113469,
+          "gauc": 0.6709523531390111,
+          "gauc_users": 475,
+          "gauc_exposures": 3144
+        },
+        "dynamic": {
+          "auc": 0.7704329886441097,
+          "log_loss": 0.539518435337381,
+          "gauc": 0.6691965803326378,
+          "gauc_users": 475,
+          "gauc_exposures": 3144
+        }
+      },
+      "ci": {}
+    }
+  },
+  "context_to_dynamic_pairs": {
+    "all": {
+      "pairs": 1107,
+      "users": 514,
+      "old_correct": 682,
+      "new_correct": 681,
+      "old_ties": 0,
+      "new_ties": 0,
+      "corrected": 8,
+      "new_errors": 9,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.008704171155215542,
+        0.006329113924050633
+      ]
+    },
+    "any_known_difference": {
+      "pairs": 805,
+      "users": 434,
+      "old_correct": 507,
+      "new_correct": 505,
+      "old_ties": 0,
+      "new_ties": 0,
+      "corrected": 5,
+      "new_errors": 7,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.01137836259181616,
+        0.006134969325153374
+      ]
+    },
+    "no_known_difference": {
+      "pairs": 302,
+      "users": 235,
+      "old_correct": 175,
+      "new_correct": 176,
+      "old_ties": 0,
+      "new_ties": 0,
+      "corrected": 3,
+      "new_errors": 2,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.01013599404489235,
+        0.017241379310344827
+      ]
+    },
+    "upload_type": {
+      "pairs": 591,
+      "users": 367,
+      "old_correct": 363,
+      "new_correct": 361,
+      "old_ties": 0,
+      "new_ties": 0,
+      "corrected": 4,
+      "new_errors": 6,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.013999701026657999,
+        0.006861653917803039
+      ]
+    },
+    "music_type": {
+      "pairs": 294,
+      "users": 217,
+      "old_correct": 190,
+      "new_correct": 189,
+      "old_ties": 0,
+      "new_ties": 0,
+      "corrected": 1,
+      "new_errors": 2,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.016342556759545924,
+        0.007042253521126761
+      ]
+    },
+    "orientation": {
+      "pairs": 209,
+      "users": 166,
+      "old_correct": 136,
+      "new_correct": 133,
+      "old_ties": 0,
+      "new_ties": 0,
+      "corrected": 1,
+      "new_errors": 4,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.03619909502262444,
+        0.00495111078272006
+      ]
+    },
+    "corrected_example": [
+      {
+        "user_id": 639,
+        "video_id": 3040490,
+        "timestamp_ms": 1651283331532,
+        "long_view": 1,
+        "play_ms": 20873,
+        "fields": {
+          "upload_type": "Web",
+          "music_type": "9.0",
+          "orientation": "portrait"
+        },
+        "context": 0.6382534123786531,
+        "dynamic": 0.6420758209705671
+      },
+      {
+        "user_id": 639,
+        "video_id": 2640184,
+        "timestamp_ms": 1651548006480,
+        "long_view": 0,
+        "play_ms": 2443,
+        "fields": {
+          "upload_type": "LongImport",
+          "music_type": "9.0",
+          "orientation": "portrait"
+        },
+        "context": 0.6423820397744631,
+        "dynamic": 0.6353238532295794
+      }
+    ],
+    "new_error_example": [
+      {
+        "user_id": 575,
+        "video_id": 438682,
+        "timestamp_ms": 1651388719229,
+        "long_view": 1,
+        "play_ms": 9666,
+        "fields": {
+          "upload_type": "ShortImport",
+          "music_type": "4.0",
+          "orientation": "portrait"
+        },
+        "context": 0.331579566570344,
+        "dynamic": 0.3629735192774372
+      },
+      {
+        "user_id": 575,
+        "video_id": 94317,
+        "timestamp_ms": 1651417580768,
+        "long_view": 0,
+        "play_ms": 1958,
+        "fields": {
+          "upload_type": "Kmovie",
+          "music_type": "4.0",
+          "orientation": "portrait"
+        },
+        "context": 0.32928375164116347,
+        "dynamic": 0.3742990709575432
+      }
+    ]
+  },
+  "invariance_pairs": 1107,
+  "context_max_weight_change": 0.0,
+  "candidate_median_max_weight_change": 0.0033629238605499268
+}

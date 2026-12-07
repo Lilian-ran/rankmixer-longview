@@ -1,0 +1,780 @@
+{
+  "seed": 42,
+  "validation_rows": 100000,
+  "pointwise": {
+    "E": {
+      "auc": 0.8047310842974743,
+      "log_loss": 0.45780262833064006,
+      "gauc": 0.7186202854720759,
+      "gauc_users": 960,
+      "gauc_exposures": 99921
+    },
+    "F": {
+      "auc": 0.8064550375901597,
+      "log_loss": 0.4548087523870203,
+      "gauc": 0.7211502054900301,
+      "gauc_users": 960,
+      "gauc_exposures": 99921
+    },
+    "context_only_refit": {
+      "auc": 0.8048640794813027,
+      "log_loss": 0.4562095294187608,
+      "gauc": 0.7188181765966545,
+      "gauc_users": 960,
+      "gauc_exposures": 99921
+    },
+    "F_hidden_creator": {
+      "auc": 0.8048723475779198,
+      "log_loss": 0.4563385810561198,
+      "gauc": 0.718773866068881,
+      "gauc_users": 960,
+      "gauc_exposures": 99921
+    }
+  },
+  "gauc_F_minus_E": {
+    "delta": 0.0025299200179543482,
+    "user_bootstrap_95pct": [
+      0.0015310079950621282,
+      0.003528118724809634
+    ]
+  },
+  "improved_vs_E": {
+    "auc": true,
+    "gauc": true,
+    "log_loss": true,
+    "overall_pair_accuracy": true
+  },
+  "all_four_improved": true,
+  "global_95pct_user_bootstrap_F_minus_E": {
+    "auc": [
+      0.0013568131690500558,
+      0.002127992758058694
+    ],
+    "log_loss": [
+      -0.0034316585436702063,
+      -0.002555712294737994
+    ]
+  },
+  "pointwise_by_cohort": {
+    "cold_video": {
+      "rows": 92491,
+      "users": 978,
+      "by_arm": {
+        "E": {
+          "auc": 0.8075485337135506,
+          "log_loss": 0.45048297431519263,
+          "gauc": 0.7220959123874939,
+          "gauc_users": 951,
+          "gauc_exposures": 92377
+        },
+        "F": {
+          "auc": 0.8093649169277426,
+          "log_loss": 0.44728516771420235,
+          "gauc": 0.7247832230748918,
+          "gauc_users": 951,
+          "gauc_exposures": 92377
+        },
+        "context_only_refit": {
+          "auc": 0.8076841069248787,
+          "log_loss": 0.44878042068992263,
+          "gauc": 0.7222913160500796,
+          "gauc_users": 951,
+          "gauc_exposures": 92377
+        },
+        "F_hidden_creator": {
+          "auc": 0.8076949652777989,
+          "log_loss": 0.44895561421286917,
+          "gauc": 0.7222712235566079,
+          "gauc_users": 951,
+          "gauc_exposures": 92377
+        }
+      }
+    },
+    "frequent_video": {
+      "rows": 7509,
+      "users": 913,
+      "by_arm": {
+        "E": {
+          "auc": 0.7595068177643407,
+          "log_loss": 0.5479613870924922,
+          "gauc": 0.6607360005398133,
+          "gauc_users": 675,
+          "gauc_exposures": 6743
+        },
+        "F": {
+          "auc": 0.7605825946715563,
+          "log_loss": 0.5474793969433667,
+          "gauc": 0.6613881620692886,
+          "gauc_users": 675,
+          "gauc_exposures": 6743
+        },
+        "context_only_refit": {
+          "auc": 0.7595886306253535,
+          "log_loss": 0.5477164804693622,
+          "gauc": 0.6607018794450348,
+          "gauc_users": 675,
+          "gauc_exposures": 6743
+        },
+        "F_hidden_creator": {
+          "auc": 0.7595810870440625,
+          "log_loss": 0.5472771862364495,
+          "gauc": 0.6597441096918882,
+          "gauc_users": 675,
+          "gauc_exposures": 6743
+        }
+      }
+    },
+    "cold_video_seen_author": {
+      "rows": 71069,
+      "users": 974,
+      "by_arm": {
+        "E": {
+          "auc": 0.8029979352971595,
+          "log_loss": 0.46452659339287633,
+          "gauc": 0.7162434186392388,
+          "gauc_users": 941,
+          "gauc_exposures": 70889
+        },
+        "F": {
+          "auc": 0.8052893805673493,
+          "log_loss": 0.4607218131433751,
+          "gauc": 0.7197796487872667,
+          "gauc_users": 941,
+          "gauc_exposures": 70889
+        },
+        "context_only_refit": {
+          "auc": 0.803127917634007,
+          "log_loss": 0.4626859077963164,
+          "gauc": 0.7163893380908907,
+          "gauc_users": 941,
+          "gauc_exposures": 70889
+        },
+        "F_hidden_creator": {
+          "auc": 0.8031292029066468,
+          "log_loss": 0.4628957746048871,
+          "gauc": 0.7163675927267685,
+          "gauc_users": 941,
+          "gauc_exposures": 70889
+        }
+      }
+    },
+    "cold_video_unseen_author": {
+      "rows": 21422,
+      "users": 945,
+      "by_arm": {
+        "E": {
+          "auc": 0.8193824977155584,
+          "log_loss": 0.4038922748365305,
+          "gauc": 0.7345848860962159,
+          "gauc_users": 796,
+          "gauc_exposures": 20746
+        },
+        "F": {
+          "auc": 0.8196036911675827,
+          "log_loss": 0.4027081462406758,
+          "gauc": 0.7347130204529132,
+          "gauc_users": 796,
+          "gauc_exposures": 20746
+        },
+        "context_only_refit": {
+          "auc": 0.8195519472967028,
+          "log_loss": 0.40264798379494093,
+          "gauc": 0.7347879178600041,
+          "gauc_users": 796,
+          "gauc_exposures": 20746
+        },
+        "F_hidden_creator": {
+          "auc": 0.8196036911675827,
+          "log_loss": 0.4027081462406758,
+          "gauc": 0.7347130204529132,
+          "gauc_users": 796,
+          "gauc_exposures": 20746
+        }
+      }
+    }
+  },
+  "pair_groups_E_to_F": {
+    "overall": {
+      "pairs": 2665,
+      "users": 381,
+      "before": {
+        "correct": 1497,
+        "wrong": 1160,
+        "ties": 8
+      },
+      "after": {
+        "correct": 1510,
+        "wrong": 1154,
+        "ties": 1
+      },
+      "corrected": 147,
+      "new_errors": 139,
+      "net_correct": 13,
+      "direction_reversals": 286,
+      "accuracy_change": 0.004878048780487805,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.0037086674559549137,
+        0.027629454966226145
+      ],
+      "tie_to_correct": 5,
+      "correct_to_tie": 0
+    },
+    "exposed_to_state_3": {
+      "pairs": 1619,
+      "users": 288,
+      "before": {
+        "correct": 916,
+        "wrong": 698,
+        "ties": 5
+      },
+      "after": {
+        "correct": 928,
+        "wrong": 691,
+        "ties": 0
+      },
+      "corrected": 92,
+      "new_errors": 83,
+      "net_correct": 12,
+      "direction_reversals": 175,
+      "accuracy_change": 0.0074119827053736875,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.005569259076545647,
+        0.04029712507409601
+      ],
+      "tie_to_correct": 3,
+      "correct_to_tie": 0
+    },
+    "without_state_3": {
+      "pairs": 1046,
+      "users": 227,
+      "before": {
+        "correct": 581,
+        "wrong": 462,
+        "ties": 3
+      },
+      "after": {
+        "correct": 582,
+        "wrong": 463,
+        "ties": 1
+      },
+      "corrected": 55,
+      "new_errors": 56,
+      "net_correct": 1,
+      "direction_reversals": 111,
+      "accuracy_change": 0.0009560229445506692,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.01737431052474657,
+        0.025342350424587243
+      ],
+      "tie_to_correct": 2,
+      "correct_to_tie": 0
+    },
+    "mixed": {
+      "pairs": 286,
+      "users": 108,
+      "before": {
+        "correct": 163,
+        "wrong": 123,
+        "ties": 0
+      },
+      "after": {
+        "correct": 162,
+        "wrong": 124,
+        "ties": 0
+      },
+      "corrected": 14,
+      "new_errors": 15,
+      "net_correct": -1,
+      "direction_reversals": 29,
+      "accuracy_change": -0.0034965034965034965,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.03000187969924812,
+        0.043721851918573196
+      ],
+      "tie_to_correct": 0,
+      "correct_to_tie": 0
+    },
+    "clear_recent": {
+      "pairs": 131,
+      "users": 11,
+      "before": {
+        "correct": 78,
+        "wrong": 53,
+        "ties": 0
+      },
+      "after": {
+        "correct": 75,
+        "wrong": 56,
+        "ties": 0
+      },
+      "corrected": 4,
+      "new_errors": 7,
+      "net_correct": -3,
+      "direction_reversals": 11,
+      "accuracy_change": -0.022900763358778626,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.03636363636363636,
+        0.15384615384615385
+      ],
+      "tie_to_correct": 0,
+      "correct_to_tie": 0
+    },
+    "exclusive": {
+      "pairs": 14,
+      "users": 6,
+      "before": {
+        "correct": 8,
+        "wrong": 6,
+        "ties": 0
+      },
+      "after": {
+        "correct": 7,
+        "wrong": 7,
+        "ties": 0
+      },
+      "corrected": 0,
+      "new_errors": 1,
+      "net_correct": -1,
+      "direction_reversals": 1,
+      "accuracy_change": -0.07142857142857142,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.1111111111111111,
+        0.0
+      ],
+      "tie_to_correct": 0,
+      "correct_to_tie": 0
+    },
+    "exactly_one_candidate_matches_state_3_tags": {
+      "pairs": 406,
+      "users": 116,
+      "before": {
+        "correct": 235,
+        "wrong": 171,
+        "ties": 0
+      },
+      "after": {
+        "correct": 237,
+        "wrong": 169,
+        "ties": 0
+      },
+      "corrected": 21,
+      "new_errors": 19,
+      "net_correct": 2,
+      "direction_reversals": 40,
+      "accuracy_change": 0.0049261083743842365,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.021621621621621623,
+        0.06422758212488898
+      ],
+      "tie_to_correct": 0,
+      "correct_to_tie": 0,
+      "user_contributions": {
+        "user_count": 116,
+        "users_net_positive": 12,
+        "users_net_negative": 8,
+        "users_net_zero": 96,
+        "equal_weight_per_user_accuracy_change": 0.01112674955039487,
+        "largest_by_pair_count": {
+          "user_id": 4,
+          "pairs": 196,
+          "net_correct": -4
+        },
+        "all_other_users": {
+          "users": 115,
+          "pairs": 210,
+          "net_correct": 6
+        }
+      }
+    },
+    "both_cold": {
+      "pairs": 2300,
+      "users": 351,
+      "before": {
+        "correct": 1302,
+        "wrong": 990,
+        "ties": 8
+      },
+      "after": {
+        "correct": 1320,
+        "wrong": 979,
+        "ties": 1
+      },
+      "corrected": 132,
+      "new_errors": 119,
+      "net_correct": 18,
+      "direction_reversals": 251,
+      "accuracy_change": 0.00782608695652174,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.0020786394274490026,
+        0.03568948891031817
+      ],
+      "tie_to_correct": 5,
+      "correct_to_tie": 0
+    },
+    "both_cold_both_authors_seen": {
+      "pairs": 1477,
+      "users": 272,
+      "before": {
+        "correct": 814,
+        "wrong": 659,
+        "ties": 4
+      },
+      "after": {
+        "correct": 841,
+        "wrong": 636,
+        "ties": 0
+      },
+      "corrected": 107,
+      "new_errors": 83,
+      "net_correct": 27,
+      "direction_reversals": 190,
+      "accuracy_change": 0.01828029790115098,
+      "accuracy_change_95pct_user_bootstrap": [
+        0.0019722572509457757,
+        0.049709125243664706
+      ],
+      "tie_to_correct": 3,
+      "correct_to_tie": 0,
+      "user_contributions": {
+        "user_count": 272,
+        "users_net_positive": 43,
+        "users_net_negative": 30,
+        "users_net_zero": 199,
+        "equal_weight_per_user_accuracy_change": 0.032474718746388014,
+        "largest_by_pair_count": {
+          "user_id": 4,
+          "pairs": 755,
+          "net_correct": 8
+        },
+        "all_other_users": {
+          "users": 271,
+          "pairs": 722,
+          "net_correct": 19
+        }
+      }
+    },
+    "both_cold_only_one_author_seen": {
+      "pairs": 718,
+      "users": 165,
+      "before": {
+        "correct": 431,
+        "wrong": 284,
+        "ties": 3
+      },
+      "after": {
+        "correct": 423,
+        "wrong": 295,
+        "ties": 0
+      },
+      "corrected": 25,
+      "new_errors": 35,
+      "net_correct": -8,
+      "direction_reversals": 60,
+      "accuracy_change": -0.011142061281337047,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.028987365291713117,
+        0.036365141481035514
+      ],
+      "tie_to_correct": 2,
+      "correct_to_tie": 0
+    },
+    "both_cold_neither_author_seen": {
+      "pairs": 105,
+      "users": 33,
+      "before": {
+        "correct": 57,
+        "wrong": 47,
+        "ties": 1
+      },
+      "after": {
+        "correct": 56,
+        "wrong": 48,
+        "ties": 1
+      },
+      "corrected": 0,
+      "new_errors": 1,
+      "net_correct": -1,
+      "direction_reversals": 1,
+      "accuracy_change": -0.009523809523809525,
+      "accuracy_change_95pct_user_bootstrap": [
+        -0.07142857142857142,
+        0.0
+      ],
+      "tie_to_correct": 0,
+      "correct_to_tie": 0
+    }
+  },
+  "creator_vs_context_only_refit": {
+    "gauc_F_minus_control": {
+      "delta": 0.002332028893375722,
+      "user_bootstrap_95pct": [
+        0.0013164151505731041,
+        0.00331973558348739
+      ]
+    },
+    "pair_groups_control_to_F": {
+      "overall": {
+        "pairs": 2665,
+        "users": 381,
+        "before": {
+          "correct": 1501,
+          "wrong": 1156,
+          "ties": 8
+        },
+        "after": {
+          "correct": 1510,
+          "wrong": 1154,
+          "ties": 1
+        },
+        "corrected": 143,
+        "new_errors": 139,
+        "net_correct": 9,
+        "direction_reversals": 282,
+        "accuracy_change": 0.003377110694183865,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.005559638015327642,
+          0.025542233383083
+        ],
+        "tie_to_correct": 5,
+        "correct_to_tie": 0
+      },
+      "both_cold": {
+        "pairs": 2300,
+        "users": 351,
+        "before": {
+          "correct": 1304,
+          "wrong": 988,
+          "ties": 8
+        },
+        "after": {
+          "correct": 1320,
+          "wrong": 979,
+          "ties": 1
+        },
+        "corrected": 128,
+        "new_errors": 117,
+        "net_correct": 16,
+        "direction_reversals": 245,
+        "accuracy_change": 0.006956521739130435,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.0025323658101806005,
+          0.033098152873380436
+        ],
+        "tie_to_correct": 5,
+        "correct_to_tie": 0
+      },
+      "both_cold_both_authors_seen": {
+        "pairs": 1477,
+        "users": 272,
+        "before": {
+          "correct": 816,
+          "wrong": 657,
+          "ties": 4
+        },
+        "after": {
+          "correct": 841,
+          "wrong": 636,
+          "ties": 0
+        },
+        "corrected": 104,
+        "new_errors": 82,
+        "net_correct": 25,
+        "direction_reversals": 186,
+        "accuracy_change": 0.016926201760324982,
+        "accuracy_change_95pct_user_bootstrap": [
+          0.0006879173564479827,
+          0.04704141747746139
+        ],
+        "tie_to_correct": 3,
+        "correct_to_tie": 0
+      }
+    }
+  },
+  "frozen_creator_ablation": {
+    "gauc_F_minus_hidden": {
+      "delta": 0.0023763394211490717,
+      "user_bootstrap_95pct": [
+        0.0013687908278737077,
+        0.0033880858551810704
+      ]
+    },
+    "pair_groups_hidden_to_F": {
+      "overall": {
+        "pairs": 2665,
+        "users": 381,
+        "before": {
+          "correct": 1504,
+          "wrong": 1153,
+          "ties": 8
+        },
+        "after": {
+          "correct": 1510,
+          "wrong": 1154,
+          "ties": 1
+        },
+        "corrected": 140,
+        "new_errors": 139,
+        "net_correct": 6,
+        "direction_reversals": 279,
+        "accuracy_change": 0.00225140712945591,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.007082442406118057,
+          0.02398581914499599
+        ],
+        "tie_to_correct": 5,
+        "correct_to_tie": 0
+      },
+      "both_cold": {
+        "pairs": 2300,
+        "users": 351,
+        "before": {
+          "correct": 1306,
+          "wrong": 986,
+          "ties": 8
+        },
+        "after": {
+          "correct": 1320,
+          "wrong": 979,
+          "ties": 1
+        },
+        "corrected": 127,
+        "new_errors": 118,
+        "net_correct": 14,
+        "direction_reversals": 245,
+        "accuracy_change": 0.00608695652173913,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.0036326857421058625,
+          0.03400351633393823
+        ],
+        "tie_to_correct": 5,
+        "correct_to_tie": 0
+      },
+      "both_cold_both_authors_seen": {
+        "pairs": 1477,
+        "users": 272,
+        "before": {
+          "correct": 818,
+          "wrong": 655,
+          "ties": 4
+        },
+        "after": {
+          "correct": 841,
+          "wrong": 636,
+          "ties": 0
+        },
+        "corrected": 103,
+        "new_errors": 83,
+        "net_correct": 23,
+        "direction_reversals": 186,
+        "accuracy_change": 0.015572105619498984,
+        "accuracy_change_95pct_user_bootstrap": [
+          -0.0006808374549856272,
+          0.0474930542094721
+        ],
+        "tie_to_correct": 3,
+        "correct_to_tie": 0
+      }
+    }
+  },
+  "examples_both_cold_both_authors_seen": {
+    "corrected": {
+      "tab": 4,
+      "candidates_in_observed_order": [
+        {
+          "user_id": 723,
+          "video_id": 1782846,
+          "timestamp_ms": 1651111545159,
+          "long_view": 1,
+          "play_ms": 28786,
+          "video_train_exposures": 0,
+          "creator_evidence": [
+            -0.21250464022159576,
+            0.015481251291930676,
+            -0.40766608715057373,
+            4.330733299255371
+          ],
+          "scores": {
+            "E": 0.48239343950188895,
+            "F": 0.44408808408349804,
+            "context_only_refit": 0.5027472309788529,
+            "F_hidden_creator": 0.49785722416315364
+          }
+        },
+        {
+          "user_id": 723,
+          "video_id": 4192856,
+          "timestamp_ms": 1651111594624,
+          "long_view": 0,
+          "play_ms": 1548,
+          "video_train_exposures": 4,
+          "creator_evidence": [
+            -0.21250464022159576,
+            -0.09355328977108002,
+            -0.7120883464813232,
+            5.446737289428711
+          ],
+          "scores": {
+            "E": 0.4872540102433372,
+            "F": 0.41151311075203795,
+            "context_only_refit": 0.507313866431408,
+            "F_hidden_creator": 0.5028347658437162
+          }
+        }
+      ]
+    },
+    "new_error": {
+      "tab": 4,
+      "candidates_in_observed_order": [
+        {
+          "user_id": 54,
+          "video_id": 1742677,
+          "timestamp_ms": 1650936785336,
+          "long_view": 0,
+          "play_ms": 2765,
+          "video_train_exposures": 0,
+          "creator_evidence": [
+            -0.21250464022159576,
+            0.01707436516880989,
+            0.16195066273212433,
+            7.220373630523682
+          ],
+          "scores": {
+            "E": 0.1291808313530949,
+            "F": 0.1549852604258903,
+            "context_only_refit": 0.14309196439685118,
+            "F_hidden_creator": 0.14456198406266374
+          }
+        },
+        {
+          "user_id": 54,
+          "video_id": 916641,
+          "timestamp_ms": 1650936819525,
+          "long_view": 1,
+          "play_ms": 22638,
+          "video_train_exposures": 7,
+          "creator_evidence": [
+            -0.32459503412246704,
+            0.22116854786872864,
+            -0.4686862826347351,
+            4.510859489440918
+          ],
+          "scores": {
+            "E": 0.13170875457204603,
+            "F": 0.11792470897352011,
+            "context_only_refit": 0.14531857641245877,
+            "F_hidden_creator": 0.14617937584152174
+          }
+        }
+      ]
+    }
+  },
+  "example_selection": "Per direction, pick the supported rare pair nearest the median strict margin reversal among such pairs.",
+  "definitions": {
+    "cold": "Video had fewer than 10 exposures in the fixed training set, giving it the shared video ID embedding.",
+    "author_seen": "The creator-evidence lookup had author support at the anchor cutoff.",
+    "gauc": "Exposure-weighted average of within-user AUC across users with both labels.",
+    "pairs": "Both candidates scored from earlier exposure. Count as correct only if the long-view video scores strictly higher.",
+    "uncertainty": "Percentile 95% intervals resample users in pairs 2000 times, conditional on these fitted models."
+  },
+  "archived_E_metrics_verified": true
+}
